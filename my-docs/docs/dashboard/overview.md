@@ -1,100 +1,53 @@
 ---
 sidebar_position: 1
-title: Dashboard Overview
-description: Overview of the PragmaTeach Teacher Dashboard and its main features
+title: Teacher Dashboard tour
+description: Quick tour of the Teacher Dashboard (Panel del Profesor)
 ---
 
-# Dashboard Overview
+# Teacher Dashboard tour
 
-The PragmaTeach Teacher Dashboard is your central hub for managing educational content, students, and gaining insights into learning progress. This guide will help you navigate and make the most of all features.
+This page gives you a quick overview of the dashboard and main actions.
 
-## Accessing the Dashboard
+## Home screen
 
-1. Go to [app.PragmaTeach.com](https://app.PragmaTeach.com)
-2. Sign in with your credentials
-3. You'll be taken to your personalized dashboard
+On the Home screen you will find three main areas:
 
-## Main Dashboard Screen
+### Quick metrics (This week)
 
-When you first log in, you'll see your personalized dashboard with:
+A summary of indicators for a quick view of course status and recent activity: active students, lessons activated, lessons completed, and success rate.
 
-### For Teachers
+### My active courses
 
-- **Welcome Message** - Personalized greeting with your name
-- **Your Metrics** - Quick overview of your teaching activity
-  - Active courses count
-  - Lessons activated this week
-  - Active students
-- **Upcoming Live Classes** - Your scheduled video meetings
-- **My Courses** - Quick access to your courses
-- **Activate Lessons** - Quick widget to activate lessons for students
+List of courses you are working on. From here you can:
 
-### For Administrators
+- Open a course to manage modules and lessons.
+- Quickly see which courses are active.
+- **See more**: access all courses you are part of.
 
-- **School Metrics** - Overview of school-wide activity
-  - Total users
-  - Active courses
-  - Student engagement
-- **Upcoming Live Classes** - All scheduled video meetings
-- **Usage Statistics** - Credit usage and subscription status
+### Lessons to activate
+
+Shortcut to lessons ready to be activated. Activating a lesson makes it available to students.
+
+---
 
 ## Navigation
 
-The dashboard includes a sidebar navigation with the following sections:
+The dashboard has a **side navigation** with:
 
-| Section | Description | Who Can Access |
-|---------|-------------|----------------|
-| **Dashboard** | Main overview screen | All users |
-| **Courses** | Manage and create courses | Teachers, Admins |
-| **Users** | Manage students, teachers, groups | Admins |
-| **Documents** | Upload and manage reference materials | Teachers, Admins |
-| **School Settings** | Configure school branding and settings | Admins |
-| **Metrics** | Detailed analytics and reports | Teachers, Admins |
-| **Chat** | AI Teaching Assistant | All users |
-
-## Quick Actions
-
-The dashboard includes a floating action button (FAB) at the bottom right with quick access to:
-
-- ➕ **Create Course** - Start a new AI-powered course
-- 📚 **Create Lesson** - Add individual lessons
-- ✏️ **Create Exercise** - Create standalone exercises
-
-## User Roles
-
-PragmaTeach supports different user roles with different permissions:
-
-### Teacher 👩‍🏫
-- Create and manage courses
-- View student progress
-- Activate lessons
-- Use AI Teaching Assistant
-- Schedule live classes
-
-### Administrator 👔
-- All teacher permissions, plus:
-- Manage all users (create, edit, delete)
-- Create and manage groups
-- Access school-wide metrics
-- Configure school settings
-- Manage subscription and credits
-
-### Student 🎓
-- Access assigned courses
-- Complete lessons and exercises
-- View personal progress
-- Use AI Student Assistant
-
-### Relative 👨‍👩‍👧
-- View linked student's progress
-- Access limited reporting
+- **Home** – Main dashboard screen.
+- **Courses** – Create and manage courses.
+- **Chat** – Access a chat room per course.
+- **Corrector** – Correct assignments with AI support.
+- **Users** – Manage students, teachers, and groups (according to your role).
 
 ---
 
-## Next Steps
+## Quick actions
 
-- [Creating Your First Course](/docs/dashboard/courses/creating-courses)
-- [Managing Users and Groups](/docs/dashboard/users/managing-users)
-- [Understanding Metrics](/docs/dashboard/metrics)
-- [Using the AI Assistant](/docs/dashboard/ai-assistant)
+A **floating action button** at the **bottom right** gives quick access to:
 
+- **Create course** – Start a new course with AI.
+- **Create lesson** – Add lessons.
+- **Create exercise** – Create exercises.
+
+Use these to jump straight into the main teaching tasks without opening the full Courses section first.

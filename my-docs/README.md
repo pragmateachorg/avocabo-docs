@@ -15,16 +15,16 @@ npm install
 In development mode, Docusaurus serves one locale at a time:
 
 ```bash
-# Serve English version (default)
+# Serve Spanish version (default)
 npm start
 
-# Serve Spanish version
-npm start -- --locale es
+# Serve English version
+npm start -- --locale en
 ```
 
 This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
 
-**Note:** When running in development mode with a specific locale, only that locale will be available. To switch languages, restart the server with the desired locale.
+**Note:** When running in development mode with a specific locale, only that locale will be available. **If you use the language switcher in the navbar, you will get "Page not found"** because the other locale was not built. To test switching languages, use the production build (see below).
 
 ## Build
 
@@ -36,16 +36,22 @@ This command generates static content into the `build` directory and can be serv
 
 ### Testing Production Build (All Locales)
 
-To test the production build with all locales available:
+To test the site **with working language switching** (no "Page not found" when changing language):
+
+```bash
+npm run start:all-locales
+```
+
+Or manually:
 
 ```bash
 npm run build
 npm run serve
 ```
 
-This will serve the built site at `http://localhost:3000` with both English and Spanish versions accessible:
-- English: `http://localhost:3000/`
-- Spanish: `http://localhost:3000/es/`
+This serves the built site at `http://localhost:3000` with both locales:
+- Spanish (default): `http://localhost:3000/` and `http://localhost:3000/docs/intro`
+- English: `http://localhost:3000/en/` and `http://localhost:3000/en/docs/intro`
 
 ## Deployment
 

@@ -36,8 +36,8 @@ const config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en', 'es'],
+    defaultLocale: 'es',
+    locales: ['es', 'en'],
     localeConfigs: {
       en: {
         label: 'English',
@@ -111,12 +111,8 @@ const config = {
                 to: '/docs/intro',
               },
               {
-                label: 'For Teachers',
-                to: '/docs/category/dashboard-for-teachers',
-              },
-              {
-                label: 'For Students',
-                to: '/docs/category/students-app',
+                label: 'Teacher Dashboard',
+                to: '/docs/category/teacher-dashboard',
               },
             ],
           },
@@ -124,16 +120,20 @@ const config = {
             title: 'Quick Links',
             items: [
               {
-                label: 'Course Creation',
-                to: '/docs/dashboard/courses/creating-courses',
+                label: 'Creating a course',
+                to: '/docs/dashboard/creating-courses',
               },
               {
-                label: 'User Management',
-                to: '/docs/dashboard/users/managing-users',
+                label: 'Creating exercises',
+                to: '/docs/dashboard/creating-exercises',
               },
               {
-                label: 'AI Assistant',
-                to: '/docs/dashboard/ai-assistant',
+                label: 'Activating lessons',
+                to: '/docs/dashboard/activating-lessons',
+              },
+              {
+                label: 'AI Corrector',
+                to: '/docs/dashboard/corrector-ai',
               },
             ],
           },

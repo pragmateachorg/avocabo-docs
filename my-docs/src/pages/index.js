@@ -11,65 +11,65 @@ const content = {
   en: {
     featureList: [
       {
-        title: 'For Teachers & Administrators',
+        title: 'Teacher Dashboard',
         icon: '👩‍🏫',
         description: (
           <>
-            Create AI-powered courses, manage students and groups, track progress with detailed 
-            metrics, and get insights from the AI teaching assistant.
+            Create courses with AI, activate lessons, create exercises, correct with the AI tool,
+            and personalize your profile, teams, and course settings.
           </>
         ),
-        link: '/docs/category/dashboard-for-teachers',
+        link: '/docs/category/teacher-dashboard',
         linkText: 'Dashboard Guide',
       },
       {
-        title: 'For Students',
+        title: 'Students & Families',
         icon: '📚',
         description: (
           <>
-            Access your courses, complete interactive lessons and exercises, track your learning 
-            progress, and get help from the AI assistant when you need it.
+            Students access courses and complete lessons; families view progress and institutional
+            content. See the intro for an overview of the Student and Family apps.
           </>
         ),
-        link: '/docs/category/students-app',
-        linkText: 'Student Guide',
+        link: '/docs/intro',
+        linkText: 'Overview',
       },
       {
         title: 'AI-Powered Learning',
         icon: '✨',
         description: (
           <>
-            PragmaTeach uses artificial intelligence to generate courses, create exercises, 
-            translate content, and provide personalized assistance to teachers and students.
+            PragmaTeach uses AI to generate courses and exercises, translate content,
+            and provide the AI corrector and personalized assistance.
           </>
         ),
-        link: '/docs/dashboard/ai-assistant',
-        linkText: 'Learn More',
+        link: '/docs/dashboard/corrector-ai',
+        linkText: 'AI Corrector',
       },
     ],
     quickStartList: [
       {
         title: 'Create Your First Course',
-        description: 'Learn how to create an AI-generated course with modules, lessons, and exercises.',
-        link: '/docs/dashboard/courses/creating-courses',
+        description: 'Create an AI-generated course with modules, lessons, and exercises.',
+        link: '/docs/dashboard/creating-courses',
         icon: '📖',
       },
       {
-        title: 'Manage Users & Groups',
-        description: 'Add students and teachers, organize them into groups, and assign courses.',
-        link: '/docs/dashboard/users/managing-users',
-        icon: '👥',
+        title: 'Create Exercises',
+        description: 'Add exercises to lessons with clear instructions for the AI.',
+        link: '/docs/dashboard/creating-exercises',
+        icon: '✏️',
       },
       {
-        title: 'Track Student Progress',
-        description: 'View metrics, analyze performance, and generate reports for your students.',
-        link: '/docs/dashboard/metrics',
-        icon: '📊',
+        title: 'Activate a Lesson',
+        description: 'Make lessons available to students when they are ready.',
+        link: '/docs/dashboard/activating-lessons',
+        icon: '▶️',
       },
       {
-        title: 'Use the AI Assistant',
-        description: 'Get answers about your students, courses, and teaching strategies.',
-        link: '/docs/dashboard/ai-assistant',
+        title: 'Correct with AI',
+        description: 'Use the AI corrector to grade student work from images or scans.',
+        link: '/docs/dashboard/corrector-ai',
         icon: '🤖',
       },
     ],
@@ -103,65 +103,65 @@ const content = {
   es: {
     featureList: [
       {
-        title: 'Para Profesores y Administradores',
+        title: 'Panel del Profesor',
         icon: '👩‍🏫',
         description: (
           <>
-            Crea cursos con IA, gestiona estudiantes y grupos, rastrea el progreso con métricas 
-            detalladas y obtén información del asistente de IA para profesores.
+            Crea cursos con IA, activa lecciones, crea ejercicios, corrige con la herramienta de IA
+            y personaliza tu perfil, equipos y configuración del curso.
           </>
         ),
-        link: '/docs/category/dashboard-for-teachers',
+        link: '/docs/category/teacher-dashboard',
         linkText: 'Guía del Panel',
       },
       {
-        title: 'Para Estudiantes',
+        title: 'Estudiantes y Familiares',
         icon: '📚',
         description: (
           <>
-            Accede a tus cursos, completa lecciones y ejercicios interactivos, rastrea tu progreso 
-            de aprendizaje y obtén ayuda del asistente de IA cuando lo necesites.
+            Los estudiantes acceden a cursos y completan lecciones; las familias ven el progreso
+            y el contenido institucional. Consulta la intro para una visión de las apps.
           </>
         ),
-        link: '/docs/category/students-app',
-        linkText: 'Guía del Estudiante',
+        link: '/docs/intro',
+        linkText: 'Resumen',
       },
       {
         title: 'Aprendizaje con IA',
         icon: '✨',
         description: (
           <>
-            PragmaTeach usa inteligencia artificial para generar cursos, crear ejercicios, 
-            traducir contenido y proporcionar asistencia personalizada a profesores y estudiantes.
+            PragmaTeach usa IA para generar cursos y ejercicios, traducir contenido
+            y ofrecer el corrector con IA y asistencia personalizada.
           </>
         ),
-        link: '/docs/dashboard/ai-assistant',
-        linkText: 'Aprende Más',
+        link: '/docs/dashboard/corrector-ai',
+        linkText: 'Corrector con IA',
       },
     ],
     quickStartList: [
       {
         title: 'Crea Tu Primer Curso',
-        description: 'Aprende cómo crear un curso generado con IA con módulos, lecciones y ejercicios.',
-        link: '/docs/dashboard/courses/creating-courses',
+        description: 'Crea un curso generado con IA con módulos, lecciones y ejercicios.',
+        link: '/docs/dashboard/creating-courses',
         icon: '📖',
       },
       {
-        title: 'Gestiona Usuarios y Grupos',
-        description: 'Agrega estudiantes y profesores, organízalos en grupos y asigna cursos.',
-        link: '/docs/dashboard/users/managing-users',
-        icon: '👥',
+        title: 'Crear Ejercicios',
+        description: 'Añade ejercicios a las lecciones con instrucciones claras para la IA.',
+        link: '/docs/dashboard/creating-exercises',
+        icon: '✏️',
       },
       {
-        title: 'Rastrea el Progreso de Estudiantes',
-        description: 'Ver métricas, analizar el rendimiento y generar reportes para tus estudiantes.',
-        link: '/docs/dashboard/metrics',
-        icon: '📊',
+        title: 'Activar una Lección',
+        description: 'Deja las lecciones disponibles para los estudiantes cuando estén listas.',
+        link: '/docs/dashboard/activating-lessons',
+        icon: '▶️',
       },
       {
-        title: 'Usa el Asistente de IA',
-        description: 'Obtén respuestas sobre tus estudiantes, cursos y estrategias de enseñanza.',
-        link: '/docs/dashboard/ai-assistant',
+        title: 'Corregir con IA',
+        description: 'Usa el corrector con IA para evaluar trabajos a partir de imágenes o escaneos.',
+        link: '/docs/dashboard/corrector-ai',
         icon: '🤖',
       },
     ],
@@ -244,7 +244,7 @@ function HomepageHeader() {
             </Link>
             <Link
               className={clsx("button button--lg", styles.heroButtonOutline)}
-              to="/docs/dashboard/courses/creating-courses">
+              to="/docs/dashboard/creating-courses">
               {t.hero.createCourse}
             </Link>
           </div>

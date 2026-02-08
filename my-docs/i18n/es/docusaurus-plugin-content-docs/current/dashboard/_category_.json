@@ -1,9 +1,8 @@
 {
-  "label": "Panel para Profesores",
+  "label": "Panel del Profesor",
   "position": 2,
   "link": {
     "type": "generated-index",
-    "description": "Guía completa del Panel del Profesor de PragmaTeach - gestiona cursos, estudiantes y aprovecha la IA para mejorar tu enseñanza."
+    "description": "Guía del Panel del Profesor de PragmaTeach: cursos, ejercicios, lecciones, corrector con IA y personalización."
   }
 }
-
