@@ -1,94 +1,88 @@
 ---
 sidebar_position: 1
 title: Welcome to PragmaTeach
-description: Introduction to PragmaTeach - AI-Powered Educational Platform
+description: Introduction to PragmaTeach — AI-powered platform for teachers, students, and families
 ---
 
 # Welcome to PragmaTeach
 
 PragmaTeach is an **AI-powered educational platform** that helps teachers create engaging courses and empowers students to learn more effectively.
 
-The platform combines the power of AI with proven educational practices to create a seamless learning experience.
-
 ---
 
 ## What is PragmaTeach?
 
-PragmaTeach consists of three main applications:
+PragmaTeach consists of two main applications:
 
-### Teacher and Administrator Panel (PragmaTeach_dashboard)
+### Teacher and Administrator Panel
 
-A full web application that allows you to:
+A full web application where teachers and school administrators can:
 
-- **Create courses with AI**: Upload documents and let the AI generate complete courses with modules, lessons, and exercises.
-- **Activate lessons**: Control which lessons are available to students.
-- **Generate slides**: The AI creates lesson slides from reference material.
-- **Manage students and groups**: Organize students in groups, assign courses, and track progress.
-- **View metrics and analytics**: Get insights on student performance and course effectiveness.
-- **Define your teaching context profile with AI**: Answer questions about your preferences and teaching style to create a personalized profile.
-- **Schedule live classes**: Run live classes from the platform.
+- **Create courses with AI** — set up language or subject courses with automatic translations.
+- **Build modules, lessons, and exercises** — generate content with AI or create it manually.
+- **Activate lessons** — control which lessons students can access.
+- **Use Eli Assistant** — an AI helper to draft content, create lessons, and edit pages.
+- **Manage pages** — rich documents for teaching materials and student workspaces.
+- **Correct assignments with AI** — upload student work and get correction support.
+- **Run live classes** — schedule and join video meetings from the platform.
+- **Manage users and groups** — organize students, teachers, and families.
+- **View metrics** *(administrators)* — track school and group performance.
+- **Send communications** *(administrators)* — broadcast messages to the school community.
 
-### Student App (PragmaTeach_students)
+### Student App
 
-A mobile and web application that allows students to:
+A mobile and web application where students can:
 
-- **Access courses**: View and navigate assigned courses.
-- **Complete lessons**: Learn with interactive lessons and various exercise types.
-- **Track progress**: Monitor progress and achievements.
-- **Get AI help**: Ask the AI assistant questions during lessons.
+- **Browse and enroll in courses**
+- **Complete lessons** with interactive exercises
+- **Track progress** and compare with classmates
+- **Join live classes** and watch recordings
+- **Ask Eli for help** during lessons
+- **Chat with classmates** in group rooms
+- **Receive notifications** about tasks and teacher feedback
 
-### Family App
+### Family accounts
 
-For families:
+Parents and guardians can:
 
-- View detailed student progress by course.
-- Access courses created by the institution for families.
-
----
-
-## Main features
-
-### AI-powered course creation
-
-Upload your materials (books, PDFs, texts, images, syllabi, web links) and let PragmaTeach's AI generate:
-
-- Complete course structures with modules and lessons.
-- Multiple exercise types (multiple choice, reading comprehension, math problems, interactive animations, etc.).
-- Automatic translations to multiple languages.
-- Content aligned to official educational programs.
-
-### Comprehensive analytics
-
-Track everything with detailed metrics:
-
-- Progress and completion rates.
-- Performance and exercise scores.
-- Time spent on lessons.
-- Course effectiveness.
-
-### Multilingual support
-
-Create courses in multiple languages (e.g. Spanish, English, German and others). Content is translated automatically while preserving educational quality.
-
-### Group management
-
-Organize your learning environment simply and flexibly:
-
-- Create student groups (classes).
-- Assign teachers to courses.
-- Control course access by group.
-- Track performance at group level.
+- **View their children's progress** across all enrolled courses
+- **Read school messages** sent by administrators
 
 ---
 
-## Documentation overview
+## Teacher Dashboard guides
 
 | Topic | Description |
 |-------|-------------|
-| [Teacher Dashboard](dashboard/overview) | Quick tour of the dashboard and navigation |
-| [Creating a course](dashboard/creating-courses) | Step-by-step course creation with AI |
-| [Creating exercises](dashboard/creating-exercises) | How to add exercises to lessons |
-| [Exercise types](dashboard/exercise-types) | Theoretical and practical exercise types |
-| [Activating a lesson](dashboard/activating-lessons) | How to make lessons available to students |
-| [Correcting with AI](dashboard/corrector-ai) | Use the AI corrector tool for assignments |
-| [Personalization](dashboard/personalization) | Teacher profile, teams, subgroups, and course settings |
+| [Dashboard tour](dashboard/overview) | Navigation, home screen, and quick actions |
+| [Creating a course](dashboard/creating-courses) | Step-by-step course setup |
+| [Managing a course](dashboard/course-management) | Modules, materials, reports, and settings |
+| [Creating lessons](dashboard/creating-lessons) | Generate or build lessons with AI |
+| [Creating exercises](dashboard/creating-exercises) | Add exercises to lessons |
+| [Exercise types](dashboard/exercise-types) | All available exercise formats |
+| [Activating lessons](dashboard/activating-lessons) | Make lessons available to students |
+| [Module autopilot](dashboard/autopilot) | Automatic lesson scheduling |
+| [Eli Assistant](dashboard/eli-assistant) | Your AI teaching assistant |
+| [Pages](dashboard/pages) | Create and manage teaching documents |
+| [Calendar](dashboard/calendar) | School events and lesson schedule |
+| [Correcting with AI](dashboard/corrector-ai) | Grade student assignments |
+| [Chat](dashboard/chat) | Group messaging with students |
+| [Live classes](dashboard/live-classes) | Schedule and run video meetings |
+| [Users and groups](dashboard/users-and-groups) | Manage your school community |
+| [Metrics](dashboard/metrics) | School and group analytics *(admin)* |
+| [Communications](dashboard/communications) | Send school-wide messages *(admin)* |
+| [School settings](dashboard/school-settings) | Institution configuration *(admin)* |
+
+## Student app guides
+
+| Topic | Description |
+|-------|-------------|
+| [Student app overview](students/overview) | Getting started and navigation |
+| [Courses](students/courses) | Browse, enroll, and open lessons |
+| [Completing lessons](students/completing-lessons) | Exercises, feedback, and retries |
+| [Tracking progress](students/progress-tracking) | Scores, rankings, and completion |
+| [Live classes](students/live-classes) | Join meetings and watch recordings |
+| [Ask Assistant](students/ai-assistant) | Get AI help during lessons |
+| [Chat](students/chat) | Message classmates |
+| [Notifications](students/notifications) | Tasks, feedback, and school messages |
+| [Family guide](students/family-guide) | Progress for parents and guardians |

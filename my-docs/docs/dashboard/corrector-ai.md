@@ -1,54 +1,84 @@
 ---
-sidebar_position: 6
+sidebar_position: 12
 title: Correcting with AI
-description: Use the AI corrector tool to grade student work
+description: Use the AI corrector to grade student assignments efficiently
 ---
 
-# AI Corrector tool
+# Correcting with AI
 
-The corrector helps you use AI to correct student work. From an image or scan of the work, the AI assists you to correct and give feedback more efficiently.
-
----
-
-## Step 1: Name the session
-
-Give the correction session a **descriptive title** (e.g. “December written test”). This helps you organize and find sessions later.
+The Corrector helps you grade student work with AI support. Upload photos or scans of assignments and get suggested corrections, feedback, and grades — then refine the result before saving.
 
 ---
 
-## Step 2: Give context to the AI
+## Where to find the Corrector
 
-So the AI can correct in line with your goals, provide context about the **module or lesson**:
-
-- The **content** being assessed.
-- **Learning objectives** for that lesson.
-- **Assessment criteria** to apply.
-- Expected **level of difficulty** for students.
+Click **Corrector** in the sidebar.
 
 ---
 
-## Step 3: Select the group
+## Two ways to start
 
-Choose the **group** (class) the assignment belongs to.
+### Start from an exercise
+
+The Corrector home screen shows shortcuts to recent exercises. Filter by course, group, or exercise type, then:
+
+- **Open** — continue an existing correction session.
+- **Create session** — start a new session linked to that exercise.
+
+This is the fastest path when correcting work tied to a specific lesson exercise.
+
+### Create a new session
+
+1. Click **Create New Session**.
+2. Enter a **Session Title** (e.g. "December written test").
+3. Select **Context** — course, module, and lesson being assessed.
+4. Optionally link a **Linked exercise** for structured context.
+5. Select the **group** or individual **students**.
+6. Click **Start Session**.
 
 ---
 
-## Step 4: Start correcting
+## Correcting student work
 
-Click **Start** to open the screen where you upload the student’s work (photo or scan).
+Inside a session:
 
-- Use the **+** (or similar) control to open a **new tab** for a new correction.
-- **Select the student**; their name will appear on the tab.
-- **Upload** the document (image or PDF) for that student.
-- Click **Start correction**. The AI will analyze the document and suggest a correction. You can refine it in the **chat** until you are satisfied.
-- When done, click **Summarize and finish** and then **View correction**. You can **edit the final text** before saving or sharing.
+1. Each student has their own **tab**. Use **+** to open a new tab for another student.
+2. **Select the student** — their name appears on the tab.
+3. **Upload** the document (PDF, PNG, JPG, WEBP, or TXT).
+4. Click **Start correction**. The AI analyzes the document and suggests a correction.
+5. Refine the result in the **chat** — ask the AI to focus on specific criteria.
+6. Edit the final text directly if needed.
+7. Click **Summarize and finish**, then **View correction**.
+8. Save or share the final correction.
 
 :::important
-As in the rest of PragmaTeach, you can edit the final text to adjust any detail.
+As in the rest of PragmaTeach, you can edit the final text to adjust any detail before saving.
 :::
 
-:::tip
-You can open **several tabs** and correct multiple assignments at once. For group work, you can select more than one student per correction.
-:::
+---
 
-When you return to the corrector later, you will see the **history of sessions** and all past corrections.
+## Session history
+
+Return to the Corrector later to see **Session History** with all past sessions. From there you can **Continue**, **Edit Session**, or **Delete Session**.
+
+---
+
+## Multiple students at once
+
+Open **several tabs** to correct multiple assignments in parallel. For group work, select more than one student per correction.
+
+---
+
+## Supported file formats
+
+PDF, PNG, JPG, WEBP, and TXT.
+
+---
+
+## Tips & tricks
+
+- **Link the exercise when possible**: Connecting a page exercise, offscreen activity, or offline assignment gives the AI structured context about what you expect.
+- **Give context in the chat**: Before uploading, describe the assessment criteria — "Grade for verb conjugation accuracy and paragraph structure."
+- **Upload clear scans**: Well-lit, straight photos produce better AI analysis than blurry or skewed images.
+- **Use tabs for batch correction**: Open one tab per student and upload all documents before starting corrections — then work through them one by one.
+- **Refine in chat**: If the first correction misses something, ask "Focus on the introduction paragraph" or "Check math calculations in section 2."

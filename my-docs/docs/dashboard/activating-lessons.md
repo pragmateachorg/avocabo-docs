@@ -1,95 +1,72 @@
 ---
-sidebar_position: 5
-title: How to activate a lesson
-description: Ways to activate a lesson so it is available to students
+sidebar_position: 7
+title: Activating lessons
+description: How to make lessons available to students in PragmaTeach
 ---
 
-# How to activate a lesson in PragmaTeach
+# Activating lessons
 
-This guide describes the different ways to activate a lesson so students can access it.
+Students can only see and complete **active** lessons. You control when each lesson becomes available.
 
-:::caution
-Before activating, review the generated or manually created exercises to ensure they match your learning objectives.
-:::
+---
+
+## Why activate lessons?
+
+Activating a lesson:
+
+- Makes it visible in the student app.
+- Allows students to start exercises and track progress.
+- Triggers notifications if configured.
+
+Inactive lessons remain hidden from students but stay editable for you.
 
 ---
 
 ## Ways to activate a lesson
 
-You can activate a lesson in **three** ways:
+### From the Home screen
 
-1. From the **main module screen**.
-2. From the **main lesson screen**.
-3. From the **side navigation panel**.
+1. Go to **Home**.
+2. Find the **Lessons to Activate** section.
+3. Click **Activate** on the lesson you want to publish.
 
----
+### From Lesson Details
 
-## Method 1: From the module screen
+1. Open the lesson from the course navigation tree.
+2. On the **Information** tab, toggle the lesson to **active**, or set a **scheduled activation date**.
 
-1. Open the course and go to the **module** that contains the lesson.
-2. Find the **activation control** (e.g. toggle) on the lesson row.
-3. Set it to **Active**. The lesson is then available to students.
+### From the course tree
 
-:::tip
-This is the fastest when you want to activate several lessons without opening each one.
-:::
+Some lessons show an activation status indicator. Click to activate directly.
 
 ---
 
-## Method 2: From the lesson screen
+## Scheduling activation
 
-1. Open the course and go to the **lesson** in the module/lesson list.
-2. Click the lesson to open it.
-3. Open **Actions** and click **Activate**.
-4. The lesson status becomes **Active** and students can see it.
+Instead of activating immediately, you can schedule a future date and time. The lesson becomes active automatically at that moment.
 
-:::note
-Only **active** lessons are visible to students and allow access to exercises.
-:::
+This works well with [Module autopilot](autopilot), which schedules lessons on selected weekdays.
 
 ---
 
-## Method 3: From the side navigation panel
+## What students see
 
-1. On the course screen, use the **left navigation panel** (list of modules and lessons).
-2. Find the lesson you want to activate.
-3. Click the **three dots (More options)** for that lesson.
-4. Choose **Activate** in the menu. The lesson is activated immediately.
+Once activated:
 
-:::tip
-The side panel is useful when you want to activate several lessons quickly without opening each lesson.
-:::
+- The lesson appears in the student's **Daily Lessons** calendar on Home.
+- It shows in the course's **Course Modules** list with a **TODO** status.
+- If the student was mid-course, it may appear in **Continue Learning**.
 
 ---
 
-## Scheduling lesson activation
+## Deactivating a lesson
 
-1. From **Actions** on the lesson screen, or from **More options** (three dots) in the side panel, select **Schedule activation**.
-2. Set the **date** and **time** when the lesson should become active.
-3. Confirm. You can see the **schedule** on the lesson screen; at the chosen time the lesson will turn **Active** automatically.
-
-:::tip
-You can cancel the schedule (e.g. with the X) and set a new one if needed.
-:::
+Toggle a lesson back to **inactive** to hide it from students. Their previous progress is preserved — they simply cannot access the lesson until you reactivate it.
 
 ---
 
-## Important points
+## Tips & tricks
 
-- **Active course**: The course must also be **active** for students to access its lessons.
-- **Activation indicator**: When a lesson is active, the side panel may show a green dot next to it.
-- **Order**: You can activate lessons in any order; they do not have to be activated in sequence.
-- **Visibility**: Once active, the lesson is available to all students in the course immediately.
-- **Deactivating**: You can deactivate a lesson at any time using the same entry points (toggle, Actions, or side panel menu).
-
----
-
-## When a lesson is active
-
-Students can:
-
-- See the lesson content.
-- Access its exercises.
-- Start working on the lesson.
-
-You can then continue activating more lessons or creating exercises for your course.
+- **Activate in order**: Students typically progress module by module. Activate lessons sequentially so the course flow makes sense.
+- **Use autopilot for regular pacing**: If you activate one lesson per week, set up [Module autopilot](autopilot) instead of doing it manually each time.
+- **Check Lessons to Activate on Home**: This widget shows everything ready to go — a quick daily habit keeps your course on schedule.

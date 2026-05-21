@@ -1,107 +1,139 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
 title: Available exercise types
-description: Theoretical and practical exercise types in PragmaTeach
+description: All exercise types available in PragmaTeach for teachers and students
 ---
 
 # Available exercise types
 
-In PragmaTeach, exercises are grouped into two main categories:
-
-- **Theoretical**: To introduce and review concepts.
-- **Practical**: To apply knowledge and assess understanding.
-
-For both, you can create exercises **with or without AI** (manual content or AI-generated from your instructions).
+PragmaTeach supports a wide range of exercise formats. Each type can be created **with AI** (from your instructions) or **manually** (you enter the content).
 
 :::tip
-The more specific the context (lesson, content, criteria), the more useful the AI’s suggestions.
+The more specific your instructions — topic, difficulty, assessment criteria — the better the AI suggestions.
 :::
 
----
-
-## 1) Theoretical exercises
-
-Used to assess knowledge and understanding.
-
-**With AI:** e.g. Theory (multi-page), Interactive animation.  
-**Without AI (manual):** e.g. Video exercise.
-
-- Choose **Theoretical exercises**, then the specific type.
-- Set the **number** of exercises and, for AI types, fill in the **instructions for the AI** (topic, difficulty, what to assess, focus: definitions, understanding, analysis, etc.).
-- Start generation and check progress in **Background tasks**.
-- For manual types, enter the content yourself (prompts, options, correct answers, etc.) and save.
+Some exercise types show a credit cost (★ number) when creating with AI. Manual exercises do not use credits.
 
 ---
 
-## 2) Practical exercises
+## Quick reference
 
-Focused on applying knowledge in situations, cases, or productions.
-
-**With AI:** e.g. Multiple choice, Reading comprehension, Listening comprehension, Math problems, Off-screen activities.  
-**Without AI (manual):** e.g. Offline tasks.
-
-- Choose **Practical exercises** and the specific type.
-- Set the **number** and, for AI types, add **instructions for the AI** (situation, criteria, what evidence you want to see).
-- Start generation, then review and adjust the result.
-- For manual types, create the task yourself (prompt, criteria, support material if any) and save.
-
-:::info
-Next to each exercise type you may see a star with a number: that is the number of **credits** used when creating that type. Exercises created without AI do not use credits.
-:::
-
----
-
-## 3) Details by type
-
-### Theory (multi-page) – Theoretical, with AI
-
-Good for introducing or reviewing a topic. It can include audio, several pages in a logical order, and real-world examples (“Why is this useful?”).  
-In the instructions, you can indicate the main topic, depth, type of examples, and tone.
-
-### Interactive animation – Theoretical, with AI
-
-Guided activity to **see and manipulate** a situation step by step. Students explore, try things, and draw conclusions.  
-In the instructions: goal of the animation, key concepts, and the kind of interaction you want (select, drag, identify, etc.).
-
-### Video exercise – Theoretical, without AI
-
-No AI. You add a video via link or by recording your screen with narration. Useful for your own explanations or recommended videos.  
-A transcript can be shown below the video for students who need it.
-
-### Multiple choice – Practical, with AI
-
-Student selects the correct option(s) for a question related to the lesson. Good for quick checks of understanding, review, or diagnosis.
-
-:::important
-All exercises can be edited: you can add, change, or remove options at any time.
-:::
-
-### Reading comprehension – Practical, with AI
-
-Student reads a text and selects the correct answers. In the instructions, specify main idea, details, vocabulary, and text length.
-
-### Listening comprehension – Practical, with AI
-
-Student listens to audio and selects the correct answers. Good for attention, global understanding, and detail comprehension (e.g. dialogues, instructions, short stories).
-
-### Math problems – Practical, with AI
-
-Focus on problem-solving and procedures, not only the final answer. Students can see **hints** and **solution steps** progressively.  
-In the instructions, define the type of problem, level, and what you want to assess.
-
-### Off-screen activities – Practical, with AI
-
-Activity to be done **outside** the platform (individually or in groups): e.g. project, experiment, interview, oral or written production. Students complete the task and hand it in as agreed (e.g. in class).  
-In the instructions, specify the **expected product** (text, audio, video, etc.), **assessment criteria**, and **evidence to submit**.
-
-### Offline tasks – Practical, without AI
-
-You upload a file for students to download (handout, image, template, etc.) and say how they submit: **via the platform** (upload) or **in class**.  
-You set a **title**, **instructions**, and optionally a **deadline** for submission.
+| Type | Category | AI | What students do |
+|------|----------|----|------------------|
+| Multi-page | Theoretical | Yes | Read through several pages of content |
+| Explainer video | Theoretical | Yes | Watch an AI-generated explainer |
+| Video | Theoretical | No | Watch a video you provide |
+| Interactive animation | Theoretical | Yes | Explore a guided interactive scenario |
+| Multiple choice | Practical | Yes | Select the correct answer(s) |
+| Reading comprehension | Practical | Yes | Read a text and answer questions |
+| Listening comprehension | Practical | Yes | Listen to audio and answer questions |
+| Math | Practical | Yes | Solve math problems with hints and steps |
+| Fill in the blanks | Practical | Yes | Complete sentences with missing words |
+| Word order | Practical | Yes | Arrange words in the correct order |
+| Ordering | Practical | Yes | Put items in the correct sequence |
+| Categorization | Practical | Yes | Sort items into categories |
+| Text selection | Practical | Yes | Highlight or select parts of a text |
+| Knowledge tree | Practical | Yes | Navigate an AI-guided knowledge map |
+| Role play | Practical | Yes | Practice through AI conversation |
+| Offscreen activity | Practical | Yes | Complete a task outside the platform |
+| Offline assignment | Practical | No | Download a file and upload completed work |
+| Page exercise | Practical | Yes | Create or edit a page as their submission |
 
 ---
 
-## Improving an AI-generated exercise
+## Theoretical exercises
 
-When editing an exercise, you can use **“Modify with AI”** to ask the AI to make it easier or harder, or to add **custom instructions** (e.g. change focus, add constraints, adjust level).  
-This is a good place to apply **discernment** (does it match your goals?) and **diligence** (clear instructions for what to improve).
+Used to introduce and review concepts.
+
+### Multi-page
+
+Several pages of content in logical order. Can include audio, examples, and a "Why is this useful?" section. Good for introducing new topics.
+
+### Explainer video
+
+An AI-generated video that explains a concept step by step.
+
+### Video
+
+You provide a video link or record your screen with narration. A transcript can appear below for accessibility. No AI generation.
+
+### Interactive animation
+
+Students explore a scenario step by step — selecting, dragging, or identifying elements. Good for visual and hands-on learning.
+
+---
+
+## Practical exercises
+
+Used to apply knowledge and assess understanding.
+
+### Multiple choice
+
+Students select the correct option(s). Good for quick checks, review, and diagnosis.
+
+### Reading comprehension
+
+Students read a passage and answer questions about main ideas, details, and vocabulary.
+
+### Listening comprehension
+
+Students listen to audio (dialogues, instructions, stories) and answer questions. Good for attention and detail comprehension.
+
+### Math
+
+Problem-solving with progressive **hints** and **solution steps**. Define the type of problem and what you want to assess in your AI instructions.
+
+### Fill in the blanks
+
+Students complete sentences with the missing words. Specify vocabulary focus and difficulty.
+
+### Word order and Ordering
+
+Students arrange words or items in the correct sequence. Useful for grammar, chronology, and process steps.
+
+### Categorization
+
+Students sort items into the correct categories or groups.
+
+### Text selection
+
+Students highlight or select specific parts of a text. Good for identifying key phrases, grammar patterns, or evidence.
+
+### Knowledge tree
+
+An AI-guided map where students explore connected concepts. The AI adapts based on their responses.
+
+### Role play
+
+Students practice through a conversation with AI, simulating real-world scenarios (e.g. ordering food, job interviews).
+
+### Offscreen activity
+
+An activity done **outside** the platform — projects, experiments, interviews, or productions. Specify the expected product, assessment criteria, and how students submit evidence.
+
+### Offline assignment
+
+You upload a file (handout, template) for students to download. They submit completed work via upload or in class. Set a title, instructions, and optional deadline.
+
+### Page exercise
+
+Students create or edit a **page** as their submission — useful for essays, reports, or creative writing that you can review in the corrector.
+
+---
+
+## Improving AI-generated exercises
+
+When editing an exercise, use **Modify with AI** to:
+
+- Make it easier or harder.
+- Change the focus (e.g. from vocabulary to grammar).
+- Add constraints (e.g. "Use only past tense").
+
+---
+
+## Tips & tricks
+
+- **Match type to goal**: Use multi-page or explainer video to teach; use multiple choice or math to assess.
+- **Role play for speaking practice**: Give the AI a clear scenario — "You are a shop assistant in Madrid. The student wants to buy a gift."
+- **Page exercises for writing**: Students write directly in the platform, making correction easier with the [AI Corrector](corrector-ai).
+- **Combine types in one lesson**: Start with a multi-page introduction, then multiple choice and a role play for practice.
