@@ -6,19 +6,38 @@ description: Automatically schedule and activate lessons on selected weekdays
 
 # Module autopilot
 
-Module autopilot automatically creates and activates one lesson with exercises on each selected weekday within a date range. It saves time when you want a steady, predictable lesson pace.
+Module autopilot automatically prepares and schedules one lesson with exercises on each selected weekday within a date range. It saves time when you want a steady, predictable lesson pace.
 
 ---
 
-## How autopilot works
+## Exercises in each lesson
 
-For a given **module**, autopilot:
+Each standard lesson includes **6 exercises**:
 
-1. Creates one new lesson (with exercises) on each selected weekday.
-2. Activates the lesson at the time you configure.
-3. Runs between a **start date** and **end date** you set.
+- **1 theoretical** — Knowledge tree
+- **5 practical**:
+  - 2 Multiple choice
+  - 1 Fill in the blanks (tap to select words)
+  - 1 Reading comprehension
+  - 1 Categorization
 
-Students see new lessons appear on schedule without manual activation.
+If the module has no suitable materials, autopilot creates a **review lesson** with the same 5 practical types only (no Knowledge tree).
+
+---
+
+## How lessons are chosen
+
+On each autopilot run day, the system first looks for an **existing inactive lesson** in the module that is not yet scheduled. If found, it adds exercises (if missing) and schedules it.
+
+If none exists, it **creates a new lesson** from course materials. If materials are insufficient, it creates a review lesson summarizing prior module content.
+
+---
+
+## Time to review
+
+When a lesson is prepared and scheduled, course teachers receive an **email and push notification** asking them to review it before activation. You can edit the lesson in the course tree before students see it.
+
+For typical weekday schedules, this gives you until the next activation time (often about a day) to review.
 
 ---
 
@@ -26,7 +45,9 @@ Students see new lessons appear on schedule without manual activation.
 
 1. Open a **course** and go to the **Info** tab (or use the course navigation tree).
 2. Find the module you want to automate.
-3. Click **Schedule autopilot** on that module.
+3. Open the module menu and choose **Configure Autopilot**.
+
+In the dialog, click **How it works?** for a summary of exercise mix, lesson reuse, and notifications.
 
 ---
 
@@ -34,10 +55,12 @@ Students see new lessons appear on schedule without manual activation.
 
 Set:
 
-- **Start date** — when autopilot begins creating lessons.
+- **Start date** — when autopilot begins (max 15 calendar days per module).
 - **End date** — when it stops.
-- **Weekdays** — which days of the week to create lessons (e.g. Monday, Wednesday, Friday).
-- **Activation time** — what time each lesson becomes available to students (in your local timezone).
+- **Weekdays** — which days of the week autopilot runs (e.g. Monday, Wednesday, Friday).
+- **Activation time** — when each scheduled lesson becomes available to students (in your local timezone).
+
+Only one module in the same course may have autopilot enabled with overlapping dates.
 
 Click **Save**.
 

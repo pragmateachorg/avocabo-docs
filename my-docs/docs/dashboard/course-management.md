@@ -8,6 +8,8 @@ description: Course details, modules, materials, reports, performance, and setti
 
 Once a course is created, the **Course Details** page is your central hub. Open any course from **Courses** in the sidebar.
 
+On the **Info** tab, the **calendar chip** on the course cover image shows the next upcoming event for that course, or **No upcoming events**. Click it to open the [Calendar](calendar) filtered to this course.
+
 ---
 
 ## Tabs overview

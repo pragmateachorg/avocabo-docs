@@ -14,6 +14,19 @@ The Calendar shows school events, manually created events, and autopilot-schedul
 
 Click **Calendar** in the sidebar.
 
+From a course, you can also open the calendar filtered to that course:
+
+- Click the **calendar** icon in the course action bar (top right), or
+- Click the **calendar chip** on the course cover image (top left of the banner on the **Info** tab). The chip shows the next upcoming event for that course, or **No upcoming events** when none are scheduled.
+
+---
+
+## Course cover calendar chip
+
+On the course **Info** tab, a small control on the cover image (calendar icon + text) shows the next upcoming calendar event for that course. If there are no future events in the next 90 days, it displays **No upcoming events**.
+
+Click the chip to open the **Calendar** with that course already selected in the filter—the same view as using the calendar button in the action bar.
+
 ---
 
 ## Views and navigation

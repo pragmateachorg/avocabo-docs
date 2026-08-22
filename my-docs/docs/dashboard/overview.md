@@ -66,6 +66,20 @@ At the top of every screen you will find:
 
 ---
 
+## Changing your password
+
+Teachers and administrators who sign in with email and password can change their password from **User Profile**:
+
+1. Open the **Profile menu** (top right).
+2. Choose **User Profile**.
+3. Below your role, click **Change password**.
+4. Enter your **Current password**, then your **New password** and **Confirm new password**.
+5. Click **Update password**.
+
+You receive a confirmation email after your password is changed. If you did not make the change, use the link in that email to reset your password immediately.
+
+---
+
 ## Eli Assistant (floating button)
 
 On most screens, a floating **Eli** button opens the AI assistant in a side panel (desktop) or full-screen sheet (mobile). Eli can help you create lessons, draft content, and edit pages. See [Eli Assistant](eli-assistant).

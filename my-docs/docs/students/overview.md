@@ -23,6 +23,19 @@ Forgot your password? Tap **Forgot your password?** to receive a reset email.
 
 ---
 
+## Changing your password
+
+If you signed in with email and password, you can update your password from your profile:
+
+1. Tap the **Profile** icon in the app bar.
+2. In **Actions**, tap **Change password**.
+3. Enter your **Current password**, then your **New password** and **Confirm new password**.
+4. Tap **Update password**.
+
+You receive a confirmation email after your password is changed. If you did not make the change, use the link in that email to reset your password immediately.
+
+---
+
 ## Navigation
 
 ### Students

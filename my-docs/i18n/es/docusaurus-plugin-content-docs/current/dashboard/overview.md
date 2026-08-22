@@ -38,6 +38,20 @@ El panel tiene una **navegación lateral** con:
 
 ---
 
+## Cambiar tu contraseña
+
+Los profesores y administradores que inicien sesión con correo y contraseña pueden cambiarla desde **Perfil de usuario**:
+
+1. Abre el **menú de perfil** (arriba a la derecha).
+2. Elige **Perfil de usuario**.
+3. Debajo de tu rol, haz clic en **Cambiar contraseña**.
+4. Introduce tu **Contraseña actual**, luego la **Nueva contraseña** y **Confirmar nueva contraseña**.
+5. Haz clic en **Actualizar contraseña**.
+
+Recibirás un correo de confirmación cuando se cambie tu contraseña. Si no fuiste tú, usa el enlace de ese correo para restablecerla de inmediato.
+
+---
+
 ## Acciones rápidas
 
 Un **botón de acción flotante** en la **parte inferior derecha** da acceso rápido a:
