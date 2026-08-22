@@ -1,0 +1,52 @@
+---
+title: Crea otros recursos con Eli
+description: Cómo crear simulaciones, actividades, historias, laboratorios de matemáticas y algoritmos en PragmaTeach Studio.
+---
+
+import Walkthrough from '../../../components/Walkthrough.astro';
+import Step from '../../../components/Step.astro';
+import Screenshot from '../../../components/Screenshot.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+Simulaciones, actividades, historias, laboratorios de matemáticas y
+algoritmos se crean conversando con Eli — no hay un formulario para estos
+(a diferencia de las presentaciones, ver
+[Crea una presentación](/studio/crea-una-presentacion/)).
+
+<Walkthrough title="Crea un recurso con Eli" minutes={3}>
+	<Step title="Elige el tipo de recurso">
+		Desde Studio, entra a la pestaña del tipo que quieres crear
+		(Simulaciones, Actividades, Historias, Laboratorios de matemáticas o
+		Algoritmos) y haz clic en **Nuevo**.
+		<Screenshot alt="Menú de Studio mostrando las pestañas de cada tipo de recurso" />
+	</Step>
+	<Step title="Se abre Eli con una pregunta inicial">
+		Eli arranca la conversación con una pregunta orientada a ese tipo de
+		recurso (por ejemplo, para una simulación te va a preguntar qué
+		fenómeno quieres que el estudiante explore).
+		<Screenshot alt="Panel de Eli abierto dentro de Studio con una pregunta inicial orientada al tipo de recurso elegido" />
+	</Step>
+	<Step title="Describe lo que quieres">
+		Cuéntale el tema, para qué nivel es y qué quieres que el estudiante
+		pueda hacer con el recurso. Cuanto más concreto seas, mejor el primer
+		resultado.
+	</Step>
+	<Step title="Revisa el resultado">
+		Eli genera el recurso completo y lo puedes probar ahí mismo, tal como
+		lo verá un estudiante.
+		<Screenshot alt="Recurso generado por Eli mostrado en la vista previa dentro de Studio" />
+	</Step>
+	<Step title="Ajusta lo que haga falta">
+		Sigue conversando con Eli para pedir cambios — más en
+		[Edita tu recurso](/studio/edita-con-el-asistente/).
+	</Step>
+</Walkthrough>
+
+<Aside type="note" title="Dónde se editan y prueban después">
+	Simulaciones, historias, laboratorios de matemáticas y algoritmos se
+	abren para editar y probar en un sitio aparte de PragmaTeach, por
+	seguridad (ese contenido lo genera la IA y puede compartirse por enlace
+	sin necesidad de iniciar sesión). Studio te lleva ahí automáticamente —
+	no necesitas buscar nada por tu cuenta. Las presentaciones y las
+	actividades sí se editan dentro de Studio.
+</Aside>

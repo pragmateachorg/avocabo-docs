@@ -1,0 +1,127 @@
+---
+/**
+ * Interactive step-by-step walkthrough. Wrap one <Step title="..."> per step.
+ * Usage:
+ *   <Walkthrough title="Crea tu primer curso" minutes={3}>
+ *     <Step title="Abre el panel de cursos">...</Step>
+ *     <Step title="Nombra tu curso">...</Step>
+ *   </Walkthrough>
+ */
+interface Props {
+	title: string;
+	minutes?: number;
+	startLabel?: string;
+}
+
+const { title, minutes, startLabel = 'Comenzar la guía →' } = Astro.props;
+---
+
+<div class="walkthrough not-content" data-walkthrough>
+	<div class="walkthrough-header">
+		<p class="walkthrough-eyebrow">Guía interactiva</p>
+		<h3>{title}</h3>
+		<button type="button" class="walkthrough-start" data-action="start">
+			{startLabel}
+		</button>
+		{
+			minutes && (
+				<p class="walkthrough-meta">
+					⏱️ Toma unos {minutes} {minutes === 1 ? 'minuto' : 'minutos'}.
+				</p>
+			)
+		}
+	</div>
+	<div class="walkthrough-progress">
+		<div class="walkthrough-progress-bar">
+			<div class="walkthrough-progress-fill"></div>
+		</div>
+		<p class="walkthrough-progress-label"></p>
+	</div>
+	<div class="walkthrough-steps">
+		<slot />
+	</div>
+	<div class="walkthrough-nav">
+		<button type="button" data-action="prev">← Anterior</button>
+		<div class="walkthrough-nav-end">
+			<button type="button" data-action="restart">Reiniciar</button>
+			<button type="button" data-action="next">Siguiente →</button>
+		</div>
+	</div>
+</div>
+
+<script>
+	function initWalkthrough(root: HTMLElement) {
+		if (root.dataset.ptInit === 'true') return;
+		root.dataset.ptInit = 'true';
+
+		const steps = Array.from(
+			root.querySelectorAll<HTMLElement>(':scope > .walkthrough-steps > .walkthrough-step'),
+		);
+		steps.forEach((step, i) => {
+			const numberEl = step.querySelector('.walkthrough-step-number');
+			if (numberEl) numberEl.textContent = String(i + 1);
+		});
+
+		const startBtn = root.querySelector<HTMLButtonElement>('[data-action="start"]');
+		const prevBtn = root.querySelector<HTMLButtonElement>('[data-action="prev"]');
+		const nextBtn = root.querySelector<HTMLButtonElement>('[data-action="next"]');
+		const restartBtn = root.querySelector<HTMLButtonElement>('[data-action="restart"]');
+		const progressFill = root.querySelector<HTMLElement>('.walkthrough-progress-fill');
+		const progressLabel = root.querySelector<HTMLElement>('.walkthrough-progress-label');
+
+		let current = 0;
+
+		function render() {
+			steps.forEach((step, i) => {
+				if (i === current) step.setAttribute('data-active', '');
+				else step.removeAttribute('data-active');
+			});
+			if (prevBtn) prevBtn.disabled = current === 0;
+			if (nextBtn) {
+				nextBtn.textContent = current === steps.length - 1 ? '¡Listo! ✓' : 'Siguiente →';
+			}
+			if (progressFill) {
+				progressFill.style.width = `${((current + 1) / steps.length) * 100}%`;
+			}
+			if (progressLabel) {
+				progressLabel.textContent = `Paso ${current + 1} de ${steps.length}`;
+			}
+		}
+
+		function start() {
+			root.setAttribute('data-started', '');
+			current = 0;
+			render();
+			root.querySelector('.walkthrough-steps')?.scrollIntoView({
+				behavior: 'smooth',
+				block: 'nearest',
+			});
+		}
+
+		startBtn?.addEventListener('click', start);
+		restartBtn?.addEventListener('click', start);
+		prevBtn?.addEventListener('click', () => {
+			if (current > 0) {
+				current -= 1;
+				render();
+			}
+		});
+		nextBtn?.addEventListener('click', () => {
+			if (current < steps.length - 1) {
+				current += 1;
+				render();
+			} else {
+				root.removeAttribute('data-started');
+			}
+		});
+
+		render();
+	}
+
+	function initAll() {
+		document.querySelectorAll<HTMLElement>('[data-walkthrough]').forEach(initWalkthrough);
+	}
+
+	initAll();
+	document.addEventListener('astro:page-load', initAll);
+</script>

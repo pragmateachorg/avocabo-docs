@@ -1,0 +1,122 @@
+---
+title: Centro de Ayuda de PragmaTeach
+description: Documentación para administradores, docentes, estudiantes y familias que usan PragmaTeach.
+template: splash
+hero:
+  tagline: Todo lo que necesitas para sacarle el máximo provecho a PragmaTeach, explicado paso a paso — con guías interactivas incluidas.
+  actions:
+    - text: Soy docente o administrador/a
+      link: /docentes/primeros-pasos/
+      icon: right-arrow
+      variant: primary
+    - text: Soy estudiante o familiar
+      link: /estudiantes/primeros-pasos/
+      icon: right-arrow
+      variant: minimal
+    - text: ¿No sabes cuál es tu rol?
+      link: /introduccion/roles-y-accesos/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import Walkthrough from '../../components/Walkthrough.astro';
+import Step from '../../components/Step.astro';
+
+<div class="quick-links not-content">
+	<p class="quick-links-label">Accesos rápidos</p>
+	<div class="quick-links-row">
+		<a href="/introduccion/iniciar-sesion/">🔑 Restablecer contraseña</a>
+		<a href="/docentes/gestion-usuarios/#agregar-un-estudiante">➕ Agregar un estudiante</a>
+		<a href="/docentes/gestion-usuarios/#crear-un-grupo">👥 Crear un grupo</a>
+		<a href="/docentes/metricas/">📊 Ver métricas</a>
+	</div>
+</div>
+
+## ¿Por dónde empiezo?
+
+<CardGrid>
+	<Card title="¿Qué es PragmaTeach?" icon="open-book">
+		Un panorama general de la plataforma y sus piezas principales.
+
+		[Empezar →](/introduccion/que-es-pragmateach/)
+	</Card>
+	<Card title="Crea tu primer curso" icon="add-document">
+		Una guía interactiva, paso a paso, para armar tu curso desde cero.
+
+		[Ver la guía →](/docentes/crea-tu-primer-curso/)
+	</Card>
+	<Card title="Gestión de usuarios" icon="seti:powershell">
+		Agrega estudiantes y familiares, y organiza tus grupos.
+
+		[Ver cómo →](/docentes/gestion-usuarios/)
+	</Card>
+	<Card title="Conoce a Eli" icon="star">
+		Tu asistente de inteligencia artificial dentro de PragmaTeach.
+
+		[Descubrir Eli →](/docentes/eli/)
+	</Card>
+</CardGrid>
+
+## Guías interactivas
+
+Algunas páginas de esta documentación incluyen guías con un botón para
+**empezar** y avanzar paso a paso, como si estuvieras usando la aplicación.
+Búscalas por este ícono: 🧭 — pruébalo tú mismo/a:
+
+<Walkthrough title="Así funciona una guía interactiva" minutes={1} startLabel="Probar →">
+	<Step title="Así se ve un paso">
+		Cada guía te lleva de a un paso a la vez, con capturas de pantalla
+		del lugar exacto donde hacer clic.
+	</Step>
+	<Step title="Avanzas a tu ritmo">
+		Usa **Siguiente** y **Anterior** para moverte, o **Reiniciar** para
+		volver a empezar en cualquier momento.
+	</Step>
+	<Step title="¡Eso es todo!">
+		Así de simple. Encuéntralas en páginas como
+		[Crea tu primer curso](/docentes/crea-tu-primer-curso/) o
+		[Inicia sesión y restablece tu contraseña](/introduccion/iniciar-sesion/).
+	</Step>
+</Walkthrough>
+
+## Explora por sección
+
+<CardGrid>
+	<Card title="👋 Introducción">
+		Qué es PragmaTeach, los roles disponibles, y cómo iniciar sesión.
+
+		[Ver la sección →](/introduccion/que-es-pragmateach/)
+	</Card>
+	<Card title="🧭 Diseño Pedagógico">
+		La filosofía y los mecanismos de aprendizaje detrás de la plataforma.
+
+		[Ver la sección →](/diseno-pedagogico/filosofia-de-ensenanza/)
+	</Card>
+	<Card title="🧑‍🏫 Docentes y Administradores">
+		Cursos, módulos y lecciones, usuarios, comunicación, métricas y Eli.
+
+		[Ver la sección →](/docentes/primeros-pasos/)
+	</Card>
+	<Card title="🎓 Estudiantes y Familiares">
+		Práctica y repaso, progreso y comunicados.
+
+		[Ver la sección →](/estudiantes/primeros-pasos/)
+	</Card>
+	<Card title="🖥️ PragmaTeach Studio">
+		Crea presentaciones, simulaciones, actividades y otros recursos
+		interactivos.
+
+		[Ver la sección →](/studio/que-es-studio/)
+	</Card>
+	<Card title="🎥 PragmaTeach Live">
+		Clases en vivo integradas dentro de un curso.
+
+		[Ver la sección →](/live/que-es-live/)
+	</Card>
+</CardGrid>
+
+---
+
+¿Este sitio no está en tu idioma todavía? Por ahora la documentación está
+disponible en **español**; inglés y alemán llegarán próximamente. Puedes
+cambiar de idioma desde el selector en la parte superior de la página.

@@ -1,0 +1,82 @@
+---
+title: Crea tu primer curso
+description: Guía interactiva para armar tu primer curso en PragmaTeach, de principio a fin.
+---
+
+import Walkthrough from '../../../components/Walkthrough.astro';
+import Step from '../../../components/Step.astro';
+import Screenshot from '../../../components/Screenshot.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+Un curso es donde vive todo tu contenido: sus módulos, lecciones,
+ejercicios y el progreso de cada estudiante. Esta guía te lleva desde un
+panel vacío hasta un curso listo para compartir.
+
+<Aside type="tip" title="Antes de empezar">
+	No necesitas tener todo el contenido listo para crear el curso. Puedes
+	empezar con la estructura y completar los módulos y lecciones después —
+	incluso puedes pedirle ayuda a [Eli](/docentes/eli/) para generar
+	contenido inicial.
+</Aside>
+
+<Walkthrough title="Crea tu primer curso" minutes={5}>
+	<Step title="Abre el panel de cursos">
+		Desde el menú lateral, entra a **Cursos**. Ahí verás todos los cursos a
+		los que tienes acceso.
+		<Screenshot alt="Menú lateral con la opción 'Cursos' resaltada, y el panel de cursos a la derecha" />
+	</Step>
+	<Step title="Haz clic en 'Nuevo curso'">
+		Busca el botón **+ Nuevo curso** en la esquina superior del panel.
+		<Screenshot alt="Panel de cursos con el botón '+ Nuevo curso' resaltado" />
+	</Step>
+	<Step title="Dale un nombre y una descripción">
+		Elige un nombre claro para tus estudiantes (por ejemplo, "Matemática
+		5to grado — Turno mañana" o "Inglés A1 — Grupo tarde") y, si quieres,
+		agrega una imagen de portada.
+		<Screenshot alt="Formulario de creación de curso con campos para nombre, descripción e imagen de portada" />
+	</Step>
+	<Step title="Define el idioma del contenido">
+		Selecciona el idioma en el que estará escrito el contenido del curso.
+		Este idioma es independiente del idioma en el que cada usuario configuró
+		su aplicación.
+		<Screenshot alt="Selector de idioma del contenido del curso durante la creación" />
+	</Step>
+	<Step title="Sube tus materiales de referencia (opcional)">
+		En el paso **Materiales del Curso**, puedes subir documentos de
+		referencia (PDFs, apuntes). PragmaTeach extrae temas de ahí para
+		ayudarte a generar contenido; también puedes saltear este paso y
+		armar todo a mano.
+		<Screenshot alt="Paso 'Materiales del Curso' durante la creación del curso, con la opción de subir documentos de referencia" />
+	</Step>
+	<Step title="Agrega tu primer módulo y lección">
+		Dentro del curso recién creado, agrega un **módulo** — una unidad
+		temática — y, dentro de él, tu primera **lección**: ahí es donde
+		vivirán los ejercicios que verán tus estudiantes. Puedes asociar
+		alguno de tus materiales de referencia a la lección desde su pestaña
+		**Referencias**.
+		<Screenshot alt="Vista del curso recién creado mostrando su primer módulo y lección" />
+	</Step>
+	<Step title="Revisa la vista de estudiante">
+		Antes de publicar, usa el botón **Vista de estudiante** para confirmar
+		que todo se ve y funciona como esperas.
+		<Screenshot alt="Botón 'Vista de estudiante' en la barra superior del editor de curso" />
+	</Step>
+	<Step title="Publica tu curso">
+		Cuando estés conforme, haz clic en **Publicar**. El curso quedará
+		visible para los grupos o estudiantes que asignes en
+		[Gestión de usuarios](/docentes/gestion-usuarios/).
+		<Screenshot alt="Botón 'Publicar' en la barra superior del editor de curso, junto a un indicador de estado 'Borrador'" />
+	</Step>
+</Walkthrough>
+
+## Después de crear tu curso
+
+- Sigue sumando módulos y lecciones para organizar el contenido pedagógico
+  del curso.
+- Entiende cómo PragmaTeach adapta la práctica de cada estudiante en
+  [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
+- Invita a tus estudiantes desde [Gestión de usuarios](/docentes/gestion-usuarios/).
+- Sigue el progreso del curso en [Las métricas](/docentes/metricas/).
+- Usa [Las páginas](/docentes/las-paginas/) para notas o guías
+  complementarias — es una herramienta aparte, no forma parte de la
+  estructura del curso.

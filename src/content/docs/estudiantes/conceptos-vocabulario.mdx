@@ -1,0 +1,89 @@
+---
+title: Conceptos y vocabulario
+description: Cómo capturar y repasar términos y conceptos en la aplicación de estudiantes de PragmaTeach.
+---
+
+import Walkthrough from '../../../components/Walkthrough.astro';
+import Step from '../../../components/Step.astro';
+import Screenshot from '../../../components/Screenshot.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+Además de las lecciones de tus cursos, PragmaTeach tiene un modo de
+**práctica de términos y conceptos** que te ayuda a no olvidar lo que ya
+aprendiste — sea vocabulario de un idioma, una fórmula de matemática o
+cualquier otra cosa puntual que quieras recordar.
+
+<Screenshot ratio="9/16" alt="Pantalla principal de la app de estudiantes mostrando cuántos términos se están por olvidar" />
+
+## Cómo se arma tu colección
+
+A diferencia de otras partes de PragmaTeach, esto **no se llena solo**:
+tú decides qué vale la pena recordar. La forma más común de agregar algo es
+preguntar qué significa mientras estudias una lección — esa pregunta queda
+guardada como un término o concepto a repasar.
+
+<Screenshot alt="Estudiante preguntando qué significa un término dentro de una lección, con la opción de guardarlo para repasar" />
+
+Una vez capturado, PragmaTeach calcula cuándo es el mejor momento para
+volver a preguntártelo: ni tan pronto que sea aburrido, ni tan tarde que ya
+lo hayas olvidado. Esto es lo que llamamos
+[repetición espaciada](/diseno-pedagogico/repeticion-espaciada-y-dominio/) —
+un mecanismo distinto del
+[aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/) que
+PragmaTeach aplica sobre tus ejercicios.
+
+## Practicar tu repaso del día
+
+<Walkthrough title="Hacer tu repaso de términos y conceptos" minutes={3}>
+	<Step title="Abre la sección de práctica">
+		Desde la pantalla principal, toca la tarjeta que te muestra cuántos
+		términos se están por olvidar.
+		<Screenshot ratio="9/16" alt="Tarjeta en la pantalla principal mostrando cuántos términos se están por olvidar" />
+	</Step>
+	<Step title="Resuelve el ejercicio">
+		Por cada término o concepto verás un ejercicio real (opción
+		múltiple, completar, etc.), no una simple tarjeta para decir "lo
+		sabía". Responde lo mejor que puedas: no pasa nada si te equivocas,
+		PragmaTeach ajustará cuándo volver a mostrártelo.
+		<Screenshot ratio="9/16" alt="Ejercicio de práctica sobre un término, con opciones de respuesta" />
+	</Step>
+	<Step title="Revisa tu respuesta">
+		Después de responder, verás si acertaste y una breve explicación o
+		ejemplo de uso.
+		<Screenshot ratio="9/16" alt="Pantalla de retroalimentación mostrando si la respuesta fue correcta, con una explicación" />
+	</Step>
+	<Step title="Continúa hasta terminar">
+		Repite hasta completar todas las tarjetas del día. La barra de
+		progreso te muestra cuánto falta.
+		<Screenshot ratio="16/6" alt="Barra de progreso en la parte superior de la sesión de práctica" />
+	</Step>
+	<Step title="¡Listo!">
+		Cuando termines, verás un resumen de tu sesión: cuántos términos
+		repasaste.
+		<Screenshot ratio="9/16" alt="Pantalla de resumen al terminar una sesión de repaso, con estadísticas de la sesión" />
+	</Step>
+</Walkthrough>
+
+## Practicar libremente (sin esperar el repaso)
+
+Si quieres reforzar algo antes de un examen, o simplemente practicar más,
+puedes elegir **Práctica libre** en lugar de esperar a que una tarjeta esté
+lista para repasar según el algoritmo.
+
+<Screenshot ratio="16/6" alt="Botón 'Práctica libre' junto al de tu repaso del día" />
+
+<Aside type="tip">
+	La práctica libre es un buen complemento, pero no reemplaza tu repaso
+	diario: es el repaso programado el que asegura que no olvides lo
+	aprendido con el tiempo.
+</Aside>
+
+## Siguientes pasos
+
+- [Repetición espaciada y dominio](/diseno-pedagogico/repeticion-espaciada-y-dominio/):
+  por qué el repaso funciona así, con un ejemplo concreto de cuántas veces
+  vas a ver un término en un año.
+- [Práctica de habilidades](/estudiantes/repaso-de-habilidades/): la otra
+  tarjeta de tu pantalla principal — distinta de esta: mezcla repaso con
+  avance, y sus habilidades se gradúan cuando las dominas.
+- [Tu progreso](/estudiantes/tu-progreso/): tu avance dentro de cada curso.

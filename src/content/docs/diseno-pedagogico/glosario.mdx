@@ -1,0 +1,95 @@
+---
+title: Glosario de términos
+description: Curso, módulo, lección, ejercicio, habilidad — qué significa cada uno y, sobre todo, cómo se relacionan entre sí.
+---
+
+import { Aside, CardGrid, Card } from '@astrojs/starlight/components';
+import SkillMap from '../../../components/SkillMap.astro';
+
+Antes de entrar en cómo funciona el aprendizaje adaptativo o la repetición
+espaciada, vale la pena definir los términos que vas a ver una y otra vez —
+sobre todo **habilidad**, que es el que más se presta a confusión.
+
+## La estructura de un curso
+
+<CardGrid>
+	<Card title="📘 Curso">
+		El contenedor de más alto nivel — por ejemplo, "Inglés A1" o
+		"Matemática 5to grado".
+	</Card>
+	<Card title="🗂️ Módulo">
+		Una unidad temática dentro de un curso — por ejemplo, "Presente
+		simple". Agrupa varias lecciones relacionadas.
+	</Card>
+	<Card title="📖 Lección">
+		Lo que un estudiante recorre de una vez — contenido y, sobre todo,
+		sus ejercicios.
+	</Card>
+	<Card title="✏️ Ejercicio">
+		La unidad mínima de práctica dentro de una lección: opción múltiple,
+		completar espacios, pronunciación, etc.
+	</Card>
+</CardGrid>
+
+Esta parte es jerárquica y sin sorpresas: un curso tiene módulos, un módulo
+tiene lecciones, una lección tiene ejercicios. Más en
+[Crea tu primer curso](/docentes/crea-tu-primer-curso/).
+
+## Habilidad (o "tema")
+
+Una **habilidad** — a veces la vas a ver como "tema" — es un conocimiento o
+capacidad concreta y evaluable: "conjugación en pasado", "ecuaciones de
+primer grado", "identificar la idea principal de un texto". No es una
+sección del curso: es una etiqueta que se le pone a un **ejercicio**, para
+decirle a PragmaTeach *qué* está evaluando ese ejercicio en particular.
+
+<Aside type="caution" title="Una lección no es una habilidad">
+	Es fácil asumir que hay una habilidad por lección, pero **no es una
+	relación 1 a 1**. Es normal que:
+
+	- **Una lección toque varias habilidades** — cada ejercicio dentro de
+	  ella puede evaluar algo distinto.
+	- **Una misma habilidad aparezca en varias lecciones** — incluso en
+	  módulos o cursos distintos — si sus ejercicios evalúan lo mismo.
+
+	Por eso el aprendizaje adaptativo estima el dominio **por habilidad**, no
+	por lección: una lección es solo el lugar donde vive el ejercicio, ver
+	[Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
+</Aside>
+
+<SkillMap />
+
+## Requisito previo
+
+Las habilidades pueden depender unas de otras: para que tenga sentido
+proponerle a un estudiante "ecuaciones de segundo grado", primero necesita
+dominar "ecuaciones de primer grado". Esa relación —**qué habilidad
+requiere a cuál**— es lo que el aprendizaje adaptativo usa para decidir qué
+es lo próximo que le conviene aprender a cada estudiante, ver la sección
+"Avance" en [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
+
+## Dominio
+
+El **dominio** es la estimación interna que PragmaTeach mantiene de qué tan
+bien recuerda un estudiante una habilidad puntual, calculada a partir de
+sus respuestas a los ejercicios que la evalúan. Es individual (cada
+estudiante tiene el suyo) y por habilidad — no un puntaje del curso ni de
+la lección. Se explica en detalle en
+[Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
+
+## Resumen rápido
+
+| Relación | Cómo es |
+| --- | --- |
+| Curso → Módulo → Lección → Ejercicio | Jerárquica: cada uno pertenece al anterior |
+| Ejercicio → Habilidad | Etiquetado, muchos a muchos: un ejercicio puede evaluar más de una habilidad, y una habilidad puede evaluarse en muchos ejercicios de muchas lecciones |
+| Habilidad → Habilidad | Requisitos previos: unas dependen de otras |
+| Estudiante + Habilidad → Dominio | Una estimación individual, no una nota del curso |
+
+## Siguientes pasos
+
+- [Nuestra filosofía de enseñanza](/diseno-pedagogico/filosofia-de-ensenanza/)
+- [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/): cómo
+  se calcula el dominio y se programa el repaso de cada habilidad.
+- [Repetición espaciada y dominio](/diseno-pedagogico/repeticion-espaciada-y-dominio/):
+  el mecanismo aparte para términos y conceptos que el estudiante captura.

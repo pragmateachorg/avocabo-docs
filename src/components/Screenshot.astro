@@ -1,0 +1,39 @@
+---
+/**
+ * Screenshot with a built-in placeholder mode.
+ *
+ * While there's no real image yet, just describe what's needed:
+ *   <Screenshot alt="Panel de cursos con el botón 'Nuevo curso' resaltado" />
+ *
+ * Once you have the real screenshot, drop the file into public/screenshots/
+ * and add `src`:
+ *   <Screenshot src="/screenshots/panel-cursos.png" alt="Panel de cursos..." />
+ */
+interface Props {
+	alt: string;
+	src?: string;
+	caption?: string;
+	ratio?: string;
+}
+
+const { alt, src, caption, ratio = '16/9' } = Astro.props;
+---
+
+<figure class="screenshot-placeholder not-content" style={`aspect-ratio:${ratio}`}>
+	{
+		src ? (
+			<img src={src} alt={alt} />
+		) : (
+			<div class="screenshot-placeholder-inner">
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+					<rect x="3" y="4" width="18" height="14" rx="2" />
+					<circle cx="8.5" cy="9.5" r="1.5" />
+					<path d="M3 15.5l5-4.5 4 3.5 3.5-3L21 15" />
+				</svg>
+				<p class="screenshot-placeholder-label">Captura de pantalla pendiente</p>
+				<p class="screenshot-placeholder-alt">{alt}</p>
+			</div>
+		)
+	}
+	{caption && <figcaption>{caption}</figcaption>}
+</figure>
