@@ -1,0 +1,455 @@
+/* PragmaTeach brand palette (indigo), following Starlight's accent token contract. */
+:root {
+	--sl-color-accent-low: #1e1b4b;
+	--sl-color-accent: #818cf8;
+	--sl-color-accent-high: #c7d2fe;
+	--pt-brand: #818cf8;
+	--pt-brand-solid: #6366f1;
+	--pt-surface: color-mix(in srgb, var(--sl-color-accent-low) 45%, var(--sl-color-gray-6));
+	--pt-border: color-mix(in srgb, var(--pt-brand) 35%, var(--sl-color-gray-5));
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #e0e7ff;
+	--sl-color-accent: #4f46e5;
+	--sl-color-accent-high: #312e81;
+	--pt-brand: #4338ca;
+	--pt-brand-solid: #4338ca;
+	--pt-surface: color-mix(in srgb, var(--sl-color-accent-low) 55%, white);
+	--pt-border: color-mix(in srgb, var(--pt-brand) 25%, var(--sl-color-gray-6));
+}
+
+/* Slightly rounder, softer corners throughout to match the app's UI. */
+.sl-markdown-content :is(.tab, .card, .starlight-aside) {
+	border-radius: 0.5rem;
+}
+
+/* Cards in a row share the row's height (CSS Grid default); pin each card's
+   last paragraph (its CTA link) to the bottom so the links line up even when
+   descriptions are different lengths. */
+.card-grid .card .body {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.card-grid .card .body > p:last-child {
+	margin-top: auto;
+	padding-top: 0.75rem;
+}
+
+/* ---------- Quick links (home page) ---------- */
+
+.quick-links {
+	margin: 0 auto 2.5rem;
+	max-width: 52rem;
+	text-align: center;
+}
+
+.quick-links-label {
+	margin: 0 0 0.75rem;
+	font-size: var(--sl-text-xs);
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--sl-color-gray-3);
+}
+
+.quick-links-row {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.6rem;
+}
+
+.quick-links-row a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.5rem 1.1rem;
+	border-radius: 999px;
+	border: 1px solid var(--pt-border);
+	background: var(--pt-surface);
+	color: var(--sl-color-white);
+	font-size: var(--sl-text-sm);
+	font-weight: 500;
+	text-decoration: none;
+	transition:
+		border-color 0.15s ease,
+		background 0.15s ease;
+}
+
+:root[data-theme='light'] .quick-links-row a {
+	color: var(--sl-color-gray-1);
+}
+
+.quick-links-row a:hover {
+	border-color: var(--pt-brand);
+	background: color-mix(in srgb, var(--pt-brand) 16%, var(--pt-surface));
+}
+
+/* ---------- Interactive walkthrough ---------- */
+
+.walkthrough {
+	--pt-step-count: 1;
+	margin: 1.75rem 0;
+	border: 1px solid var(--pt-border);
+	border-radius: 0.75rem;
+	background: var(--pt-surface);
+	overflow: hidden;
+}
+
+.walkthrough-header {
+	padding: 1.25rem 1.5rem;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 1rem;
+	border-bottom: 1px solid var(--pt-border);
+}
+
+.walkthrough-eyebrow {
+	flex-basis: 100%;
+	margin: 0;
+	font-size: var(--sl-text-xs);
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--pt-brand);
+}
+
+.walkthrough-header h3 {
+	margin: 0;
+	flex: 1 1 auto;
+	font-size: var(--sl-text-h4);
+}
+
+.walkthrough-meta {
+	margin: 0.15rem 0 0;
+	flex-basis: 100%;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+}
+
+button.walkthrough-start,
+.walkthrough-nav button {
+	font: inherit;
+	font-weight: 600;
+	font-size: var(--sl-text-sm);
+	cursor: pointer;
+	border-radius: 0.4rem;
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--pt-brand-solid);
+	background: var(--pt-brand-solid);
+	color: white;
+	transition: opacity 0.15s ease;
+}
+
+button.walkthrough-start:hover,
+.walkthrough-nav button:hover {
+	opacity: 0.88;
+}
+
+.walkthrough-nav button[data-action='prev'],
+.walkthrough-nav button[data-action='restart'] {
+	background: transparent;
+	color: var(--sl-color-white);
+}
+
+:root[data-theme='light'] .walkthrough-nav button[data-action='prev'],
+:root[data-theme='light'] .walkthrough-nav button[data-action='restart'] {
+	color: var(--sl-color-black);
+}
+
+.walkthrough-nav button:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+
+.walkthrough-progress {
+	padding: 0.85rem 1.5rem 0;
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+.walkthrough-progress-bar {
+	flex: 1;
+	height: 6px;
+	border-radius: 999px;
+	background: var(--sl-color-gray-5);
+	overflow: hidden;
+}
+
+.walkthrough-progress-fill {
+	height: 100%;
+	width: 0%;
+	background: var(--pt-brand-solid);
+	border-radius: inherit;
+	transition: width 0.25s ease;
+}
+
+.walkthrough-progress-label {
+	margin: 0;
+	white-space: nowrap;
+	font-size: var(--sl-text-xs);
+	color: var(--sl-color-gray-3);
+}
+
+.walkthrough-steps {
+	padding: 1.5rem;
+}
+
+.walkthrough:not([data-started]) .walkthrough-steps,
+.walkthrough:not([data-started]) .walkthrough-nav {
+	display: none;
+}
+
+.walkthrough[data-started] .walkthrough-header .walkthrough-start {
+	display: none;
+}
+
+.walkthrough-step {
+	display: none;
+}
+
+.walkthrough-step[data-active] {
+	display: block;
+}
+
+.walkthrough-step-heading {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	margin-bottom: 0.75rem;
+}
+
+.walkthrough-step-number {
+	flex: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.75rem;
+	height: 1.75rem;
+	border-radius: 999px;
+	background: var(--pt-brand-solid);
+	color: white;
+	font-size: var(--sl-text-xs);
+	font-weight: 700;
+}
+
+.walkthrough-step-heading h4 {
+	margin: 0;
+	font-size: var(--sl-text-h5);
+}
+
+.walkthrough-step-body > :first-child {
+	margin-top: 0;
+}
+
+.walkthrough-nav {
+	padding: 1rem 1.5rem 1.5rem;
+	display: flex;
+	justify-content: space-between;
+	gap: 0.75rem;
+	border-top: 1px solid var(--pt-border);
+}
+
+.walkthrough-nav .walkthrough-nav-end {
+	display: flex;
+	gap: 0.5rem;
+}
+
+/* ---------- Screenshot placeholder ---------- */
+
+.screenshot-placeholder {
+	margin: 1.25rem 0;
+	border: 1.5px dashed var(--pt-border);
+	border-radius: 0.65rem;
+	background: var(--pt-surface);
+}
+
+.screenshot-placeholder-inner {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	text-align: center;
+	padding: 2rem 1.5rem;
+	min-height: 8rem;
+}
+
+.screenshot-placeholder-inner svg {
+	width: 2.25rem;
+	height: 2.25rem;
+	color: var(--pt-brand);
+	opacity: 0.85;
+}
+
+.screenshot-placeholder-label {
+	margin: 0;
+	font-size: var(--sl-text-xs);
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--pt-brand);
+}
+
+.screenshot-placeholder-alt {
+	margin: 0;
+	max-width: 32rem;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+}
+
+.screenshot-placeholder img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 0.6rem;
+	overflow: clip;
+}
+
+.screenshot-placeholder figcaption {
+	padding: 0.6rem 1rem;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+	text-align: center;
+	border-top: 1px solid var(--pt-border);
+}
+
+/* ---------- Skill map diagram ---------- */
+
+.skillmap {
+	margin: 1.75rem 0;
+	padding: 1.5rem;
+	border: 1px solid var(--pt-border);
+	border-radius: 0.75rem;
+	background: var(--pt-surface);
+}
+
+.skillmap-course {
+	margin: 0 0 1.25rem;
+	font-size: var(--sl-text-xs);
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--pt-brand);
+}
+
+.skillmap-modules {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+	gap: 1rem;
+}
+
+.skillmap-module {
+	padding: 0.85rem;
+	border: 1px solid var(--pt-border);
+	border-radius: 0.6rem;
+	background: color-mix(in srgb, var(--pt-surface) 60%, transparent);
+}
+
+.skillmap-module-name {
+	margin: 0 0 0.6rem;
+	font-size: var(--sl-text-sm);
+	font-weight: 600;
+}
+
+.skillmap-lessons {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+}
+
+.skillmap-lesson {
+	padding: 0.6rem 0.7rem;
+	border: 1px dashed var(--pt-border);
+	border-radius: 0.5rem;
+}
+
+.skillmap-lesson-name {
+	margin: 0 0 0.45rem;
+	font-size: var(--sl-text-xs);
+	color: var(--sl-color-gray-3);
+}
+
+.skillmap-exercises {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.skillmap-chip {
+	display: inline-block;
+	padding: 0.2rem 0.55rem;
+	border-radius: 999px;
+	font-size: var(--sl-text-xs);
+	font-weight: 600;
+	border: 1.5px solid var(--pt-skill-color, var(--pt-brand));
+	background: color-mix(in srgb, var(--pt-skill-color, var(--pt-brand)) 20%, transparent);
+	color: var(--sl-color-white);
+}
+
+:root[data-theme='light'] .skillmap-chip {
+	color: var(--sl-color-gray-1);
+}
+
+.skillmap-dot {
+	display: inline-block;
+	width: 0.65rem;
+	height: 0.65rem;
+	border-radius: 999px;
+	margin-right: 0.5rem;
+	vertical-align: middle;
+	background: var(--pt-skill-color, var(--pt-brand));
+}
+
+.skillmap-chip-a {
+	--pt-skill-color: #f59e0b;
+}
+.skillmap-chip-b {
+	--pt-skill-color: #10b981;
+}
+.skillmap-chip-c {
+	--pt-skill-color: #ec4899;
+}
+.skillmap-chip-d {
+	--pt-skill-color: #38bdf8;
+}
+
+.skillmap-legend {
+	margin-top: 1.25rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--pt-border);
+}
+
+.skillmap-legend-label {
+	margin: 0 0 0.6rem;
+	font-size: var(--sl-text-sm);
+	font-weight: 600;
+}
+
+.skillmap-legend ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.5rem;
+}
+
+.skillmap-legend li {
+	display: flex;
+	align-items: center;
+	font-size: var(--sl-text-sm);
+}
+
+.skillmap-caption {
+	margin-top: 1.25rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--pt-border);
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+}

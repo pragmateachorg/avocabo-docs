@@ -1,0 +1,38 @@
+---
+title: Programar una clase en vivo
+description: Cómo agendar una sesión de PragmaTeach Live dentro de un curso.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import Walkthrough from '../../../components/Walkthrough.astro';
+import Step from '../../../components/Step.astro';
+import Screenshot from '../../../components/Screenshot.astro';
+
+<Aside type="caution" title="Borrador pendiente de confirmación">
+	Los pasos exactos de esta guía todavía no fueron verificados contra la
+	aplicación real. Úsala como referencia general hasta la próxima
+	revisión.
+</Aside>
+
+<Walkthrough title="Programar una clase en vivo" minutes={3}>
+	<Step title="Abre tu curso">
+		Entra al curso donde quieres agendar la clase.
+		<Screenshot alt="Vista de un curso con la opción de agregar una clase en vivo" />
+	</Step>
+	<Step title="Agrega una clase en vivo">
+		Busca la opción para programar una sesión de **PragmaTeach Live**.
+		<Screenshot alt="Formulario para programar una nueva clase en vivo" />
+	</Step>
+	<Step title="Define fecha, hora y duración">
+		Elige cuándo será la clase y cuánto durará.
+		<Screenshot alt="Selector de fecha, hora y duración para una clase en vivo" />
+	</Step>
+	<Step title="Elige a quién invitar">
+		Selecciona el grupo o curso que participará.
+		<Screenshot alt="Selector de grupo o curso a invitar a la clase en vivo" />
+	</Step>
+	<Step title="Confirma">
+		Al guardar, la clase queda visible en el curso y se notifica a los
+		estudiantes invitados.
+	</Step>
+</Walkthrough>

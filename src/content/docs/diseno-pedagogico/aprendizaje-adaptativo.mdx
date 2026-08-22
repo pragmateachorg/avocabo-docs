@@ -1,0 +1,170 @@
+---
+title: Aprendizaje adaptativo
+description: Cómo PragmaTeach estima el dominio, programa el repaso con intervalos crecientes, y cuándo una habilidad se gradúa.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import Screenshot from '../../../components/Screenshot.astro';
+
+PragmaTeach no trata a todos los estudiantes de un curso por igual. Cada
+uno tiene su propio nivel de dominio por tema o habilidad, estimado a
+partir de cómo le fue en los ejercicios que ya hizo — y ese nivel es el que
+usamos para decidir qué priorizar. A esto lo llamamos **aprendizaje
+adaptativo** — uno de los pilares de
+[nuestra filosofía de enseñanza](/diseno-pedagogico/filosofia-de-ensenanza/).
+
+Es independiente de la materia: funciona igual para un curso de idiomas,
+matemática, historia o cualquier otra cosa que enseñe tu institución.
+
+## La idea en simple
+
+Tus cursos están hechos de [módulos y lecciones](/docentes/crea-tu-primer-curso/),
+y las lecciones contienen ejercicios. Ese es todo el rol que juega la
+lección acá: es donde vive el ejercicio. Lo que le importa al aprendizaje
+adaptativo es **qué tema o habilidad evalúa ese ejercicio**, no en qué
+lección está.
+
+Por ejemplo: un ejercicio de completar oraciones en tu lección "El
+pretérito" puede estar etiquetado con el tema "conjugación en pasado".
+Cuando un estudiante lo resuelve, PragmaTeach actualiza su dominio de **ese
+tema** — no algo así como "dominio de la lección".
+
+Esto tiene dos consecuencias prácticas:
+
+- Si dos lecciones distintas (incluso de cursos distintos) tienen
+  ejercicios sobre el mismo tema, ambas alimentan la misma estimación de
+  dominio.
+- Si una sola lección mezcla ejercicios de varios temas, cada tema se
+  actualiza por separado, con las respuestas que le corresponden a él.
+
+<Screenshot alt="Vista de un tema o habilidad mostrando la estimación de dominio de un estudiante" />
+
+## La tarjeta de práctica del estudiante
+
+En su pantalla principal, el estudiante tiene una tarjeta de práctica por
+cada curso — además de la de
+[términos y conceptos](/estudiantes/conceptos-vocabulario/), que es un
+mecanismo aparte. La tarjeta arma **una sola sesión que mezcla dos cosas**:
+
+1. **Repaso**: habilidades que ya aprendió y a las que les toca un
+   refuerzo (según el calendario de abajo).
+2. **Avance**: habilidades nuevas que todavía no domina pero cuyos
+   requisitos previos ya cumplió — lo próximo que le conviene aprender.
+
+El repaso nunca ocupa más del **40% de la sesión**: aunque haya mucho
+acumulado para repasar, la mayor parte de cada sesión siempre empuja hacia
+adelante. Y si un lado no tiene nada que aportar, el otro llena la sesión
+completa. La tarjeta desaparece sola cuando no hay nada en ninguno de los
+dos.
+
+## Cuándo se repasa una habilidad: intervalos que crecen
+
+Cada habilidad aprendida lleva su propio calendario de repaso, y ese
+calendario **se estira con cada repaso exitoso**:
+
+- **Solo cuenta el recuerdo espaciado.** Responder cinco ejercicios del
+  mismo tema dentro de una misma lección no "adelanta" nada: para crecer,
+  el intervalo exige haber recordado la habilidad **después** de la pausa
+  programada. Responder bien antes de tiempo simplemente reinicia el reloj
+  — lo que también significa que una habilidad que tus lecciones siguen
+  ejercitando naturalmente **nunca necesita repaso dedicado**: el repaso
+  programado solo toma la posta cuando el curso avanza hacia otros temas.
+- **Cuánto crece depende de la confianza.** Un recuerdo respaldado por un
+  dominio estimado muy alto multiplica el intervalo **×3**; uno sólido,
+  **×2**; uno justito, **×1.5**. Los estudiantes seguros espacian más
+  rápido; los que dudan reciben más acompañamiento.
+- **Un error lo encoge.** Fallar un repaso (sin llegar a "desaprender" la
+  habilidad) reduce el intervalo a la mitad: un control más cercano, sin
+  volver a empezar.
+
+## La graduación: el repaso tiene un final
+
+Cuando una habilidad completa toda la escalera de intervalos — el tope es
+un intervalo de casi dos meses — y el estudiante **vuelve a recordarla
+bien tras esa pausa larga**, la habilidad **se gradúa**: sale del repaso
+programado, para siempre.
+
+Graduarse no es que PragmaTeach se olvide de ella — es que deja de
+preguntar y pasa a **vigilar en silencio**: cada ejercicio normal que
+toque esa habilidad sigue actualizando el dominio, y ante un error real la
+habilidad vuelve con un ciclo corto de confirmación. La confianza se gana
+con evidencia y se pierde con evidencia.
+
+<Aside type="note" title="¿Entonces ya no es 'para siempre'?">
+	Correcto — esto cambió. Antes una habilidad dominada reaparecía en el
+	repaso indefinidamente, al mismo ritmo. Hoy el repaso es un camino con
+	salida: para un estudiante que responde bien y con seguridad, son
+	típicamente **4 repasos espaciados a lo largo de ~4 meses, y listo**.
+</Aside>
+
+## Ejemplos concretos
+
+<Aside type="caution" title="Números aproximados">
+	Los ejemplos usan la configuración por defecto de la plataforma
+	(intervalo inicial de ~5 días). El intervalo exacto de cada habilidad
+	puede variar según cómo esté configurada en el mapa curricular.
+</Aside>
+
+**Caso 1 — María domina rápido.** Aprende "ecuaciones de primer grado" en
+la lección del día 0, respondiendo bien y con seguridad:
+
+| Momento | Qué pasa |
+| --- | --- |
+| Día 0 | Aprende la habilidad en su lección |
+| ~Día 5 | 1er repaso — correcto y seguro → intervalo ×3 |
+| ~Día 18 | 2do repaso — correcto → ×3 |
+| ~Día 59 | 3er repaso — correcto → tope alcanzado |
+| ~Día 115 | 4to repaso, tras casi dos meses de pausa — correcto → **graduada** 🎓 |
+
+Cuatro repasos en cuatro meses. Después de eso, María no vuelve a ver esa
+habilidad en su práctica — a menos que un ejercicio normal muestre que se
+le escapó.
+
+**Caso 2 — Lucas falla un repaso.** Va por el 2do repaso (~día 18) y se
+equivoca, aunque sin "desaprender" la habilidad. Su intervalo se reduce a
+la mitad: en vez de esperar ~un mes y medio, PragmaTeach se lo vuelve a
+preguntar en ~una semana. Si acierta, la escalera sigue subiendo desde
+ahí — un tropiezo cuesta un control extra, no volver a empezar.
+
+**Caso 3 — Sofía usa la habilidad todos los días.** Su curso sigue
+ejercitando "conjugación en pasado" lección tras lección. Cada respuesta
+correcta reinicia el reloj del repaso, así que el repaso dedicado **nunca
+llega a dispararse** mientras el curso la mantenga viva. Sin trabajo
+doble: el repaso programado existe para lo que el curso dejó atrás.
+
+**Caso 4 — un desliz después de graduarse.** Meses después de graduar una
+habilidad, Diego falla un ejercicio normal que la evalúa. La graduación se
+suspende y la habilidad vuelve con un ciclo corto de confirmación; si la
+vuelve a demostrar, retoma el camino hacia graduarse de nuevo.
+
+**Caso 5 — el olvido de verdad.** Si los errores se acumulan hasta que el
+dominio estimado cae por debajo del piso de "aprendida", la habilidad sale
+del repaso por completo: ya no hay nada que "refrescar". Vuelve al terreno
+del aprendizaje normal — ejercicios de lecciones y el lado de **avance** de
+la tarjeta de práctica.
+
+## Aprendizaje adaptativo vs. repetición espaciada
+
+Son dos mecanismos relacionados pero distintos:
+
+| | Aprendizaje adaptativo (habilidades) | [Repetición espaciada](/diseno-pedagogico/repeticion-espaciada-y-dominio/) (términos y conceptos) |
+| --- | --- | --- |
+| Qué repasa | Habilidades evaluadas por ejercicios de tus lecciones | Términos y conceptos que el estudiante capturó |
+| Cómo entra al repaso | Automático, al aprenderse | El estudiante lo captura preguntando qué significa |
+| Ritmo entre repasos | Crece ×1.5–×3 con cada recuerdo espaciado exitoso | Crece con cada acierto |
+| ¿Termina alguna vez? | **Sí — se gradúa** tras completar la escalera (~4 meses de éxitos) | No se gradúa, pero los intervalos llegan a superar el año |
+| Efecto de un error | Encoge el intervalo a la mitad; errores graves la expulsan del repaso | Acorta mucho el próximo repaso, sin sacarla de la colección |
+| Qué ve el estudiante | Ejercicios reales de sus lecciones | Ejercicios generados a partir del término o concepto |
+
+## ¿Qué significa esto para ti como docente?
+
+- **No necesitas ordenar manualmente la repetición.** Enfócate en crear
+  buenos ejercicios; el sistema estima el dominio, programa los refuerzos
+  y decide cuándo una habilidad ya no los necesita.
+- **El progreso es individual.** Dos estudiantes en el mismo curso pueden
+  tener niveles de dominio muy distintos en el mismo tema, y también
+  graduarse en momentos muy distintos — es esperable.
+- **Las métricas reflejan dominio estimado, no solo actividad.** En
+  [Las métricas](/docentes/metricas/) puedes ver cómo viene cada
+  estudiante (o el grupo) en los distintos temas, no solo cuánto tiempo
+  pasaron en la app.

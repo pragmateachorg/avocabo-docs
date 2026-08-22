@@ -1,0 +1,46 @@
+---
+title: Crea una presentación
+description: Guía interactiva para crear una presentación con PragmaTeach Studio, usando el formulario guiado.
+---
+
+import Walkthrough from '../../../components/Walkthrough.astro';
+import Step from '../../../components/Step.astro';
+import Screenshot from '../../../components/Screenshot.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+A diferencia de los demás recursos de Studio, una **presentación** no se
+crea conversando con Eli desde cero: se genera con un formulario guiado a
+partir del contenido de tu curso.
+
+<Walkthrough title="Crea una presentación" minutes={3}>
+	<Step title="Abre Studio y elige Presentaciones">
+		Desde Studio, entra a la pestaña **Presentaciones** y haz clic en
+		**Nueva presentación**.
+		<Screenshot alt="Pestaña 'Presentaciones' en Studio con el botón 'Nueva presentación' resaltado" />
+	</Step>
+	<Step title="Elige el curso o módulo de origen">
+		Selecciona de qué curso o módulo va a salir el contenido de la
+		presentación.
+		<Screenshot alt="Selector de curso y módulo de origen para una nueva presentación" />
+	</Step>
+	<Step title="Ajusta el estilo">
+		Elige el estilo visual, la cantidad aproximada de diapositivas, cuánto
+		texto por diapositiva y cuánto movimiento/animación quieres.
+		<Screenshot alt="Formulario con opciones de estilo, cantidad de diapositivas, densidad de texto y nivel de animación" />
+	</Step>
+	<Step title="Genera y revisa">
+		Studio arma la presentación completa. Recórrela diapositiva por
+		diapositiva.
+		<Screenshot alt="Presentación generada mostrando varias diapositivas en el panel lateral" />
+	</Step>
+	<Step title="Ajusta lo que haga falta">
+		Una vez generada, sí puedes seguir ajustándola — más en
+		[Edita tu recurso](/studio/edita-con-el-asistente/).
+	</Step>
+</Walkthrough>
+
+<Aside type="tip">
+	¿Quieres crear otro tipo de recurso (una simulación, una actividad, un
+	laboratorio de matemáticas)? Esos se crean distinto — ver
+	[Crea otros recursos con Eli](/studio/crea-otros-recursos/).
+</Aside>

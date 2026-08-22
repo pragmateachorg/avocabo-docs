@@ -18,23 +18,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: pnpm
 
       - name: Install dependencies
-        working-directory: ./my-docs
-        run: npm install
+        run: pnpm install --frozen-lockfile
 
       - name: Build site
-        working-directory: ./my-docs
-        run: npm run build
+        run: pnpm build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: my-docs/build
+          path: dist
 
       - name: Deploy
         id: deployment

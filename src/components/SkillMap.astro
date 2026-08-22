@@ -1,0 +1,92 @@
+---
+/**
+ * Illustrative diagram: course structure (módulo → lección → ejercicio) vs.
+ * the skills (habilidades) tagged onto exercises. Exercise chips are
+ * color-coded by skill so the same color reappearing in a different
+ * lesson/module makes the many-to-many relationship visible at a glance —
+ * a skill is not the same thing as a lesson.
+ */
+interface Exercise {
+	skill: string;
+}
+interface Lesson {
+	name: string;
+	exercises: Exercise[];
+}
+interface ModuleBox {
+	name: string;
+	lessons: Lesson[];
+}
+
+const modules: ModuleBox[] = [
+	{
+		name: 'Módulo 1 — Presente simple',
+		lessons: [
+			{ name: 'Lección 1.1 — Afirmaciones', exercises: [{ skill: 'a' }, { skill: 'b' }] },
+			{ name: 'Lección 1.2 — Preguntas', exercises: [{ skill: 'a' }, { skill: 'c' }] },
+		],
+	},
+	{
+		name: 'Módulo 2 — Pasado simple',
+		lessons: [
+			{ name: 'Lección 2.1 — Verbos regulares', exercises: [{ skill: 'b' }, { skill: 'd' }] },
+		],
+	},
+];
+
+const skills = [
+	{ key: 'a', label: 'Conjugación en presente' },
+	{ key: 'b', label: 'Vocabulario cotidiano' },
+	{ key: 'c', label: 'Formular preguntas' },
+	{ key: 'd', label: 'Conjugación en pasado' },
+];
+---
+
+<figure class="skillmap not-content">
+	<figcaption class="skillmap-course">Curso — Inglés A1</figcaption>
+	<div class="skillmap-modules">
+		{
+			modules.map((m) => (
+				<div class="skillmap-module">
+					<p class="skillmap-module-name">{m.name}</p>
+					<div class="skillmap-lessons">
+						{m.lessons.map((l) => (
+							<div class="skillmap-lesson">
+								<p class="skillmap-lesson-name">{l.name}</p>
+								<div class="skillmap-exercises">
+									{l.exercises.map((e, i) => (
+										<span class={`skillmap-chip skillmap-chip-${e.skill}`}>Ej. {i + 1}</span>
+									))}
+								</div>
+							</div>
+						))}
+					</div>
+				</div>
+			))
+		}
+	</div>
+	<div class="skillmap-legend">
+		<p class="skillmap-legend-label">
+			Habilidades evaluadas — cada una cruza lecciones y hasta módulos distintos:
+		</p>
+		<ul>
+			{
+				skills.map((s) => (
+					<li>
+						<span class={`skillmap-dot skillmap-chip-${s.key}`} />
+						{s.label}
+					</li>
+				))
+			}
+		</ul>
+	</div>
+	<figcaption class="skillmap-caption">
+		Los ejercicios de <strong>Ej. 1</strong> en las lecciones 1.1 y 1.2 —
+		distintas lecciones, mismo módulo — alimentan la misma habilidad
+		("Conjugación en presente"). El <strong>Ej. 2</strong> de la lección
+		1.1 y el <strong>Ej. 1</strong> de la lección 2.1 — módulos distintos —
+		alimentan otra habilidad compartida ("Vocabulario cotidiano"). Y la
+		lección 1.1, por sí sola, ya evalúa dos habilidades distintas, una por
+		ejercicio.
+	</figcaption>
+</figure>

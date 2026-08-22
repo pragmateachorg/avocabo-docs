@@ -1,0 +1,95 @@
+---
+title: Gestión de usuarios
+description: Agrega estudiantes y familiares, y organiza tus grupos en PragmaTeach.
+---
+
+import Walkthrough from '../../../components/Walkthrough.astro';
+import Step from '../../../components/Step.astro';
+import Screenshot from '../../../components/Screenshot.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+Desde **Gestión de usuarios** administras a todas las personas que
+interactúan con tu institución en PragmaTeach: estudiantes, familiares y
+otros docentes o administradores.
+
+<Screenshot alt="Panel de gestión de usuarios con pestañas para Estudiantes, Familiares y Grupos" />
+
+## Agregar un estudiante
+
+<Walkthrough title="Agregar un estudiante" minutes={2}>
+	<Step title="Abre Gestión de usuarios">
+		Desde el menú lateral, entra a **Usuarios** y selecciona la pestaña
+		**Estudiantes**.
+		<Screenshot alt="Pestaña 'Estudiantes' dentro del panel de gestión de usuarios" />
+	</Step>
+	<Step title='Haz clic en "+ Agregar estudiante"'>
+		El botón está en la esquina superior derecha del listado.
+		<Screenshot alt="Listado de estudiantes con el botón '+ Agregar estudiante' resaltado" />
+	</Step>
+	<Step title="Completa sus datos">
+		Ingresa nombre, apellido y correo electrónico (o genera un usuario sin
+		correo, si tu institución gestiona el acceso de otra forma).
+		<Screenshot alt="Formulario para agregar un nuevo estudiante con campos de nombre, apellido y correo" />
+	</Step>
+	<Step title="Asígnalo a un grupo">
+		Selecciona el grupo al que pertenece para que reciba automáticamente
+		los cursos asignados a ese grupo.
+		<Screenshot alt="Selector de grupo al agregar un nuevo estudiante" />
+	</Step>
+	<Step title="Confirma y envía la invitación">
+		El estudiante (o su familiar, según la edad) recibirá un correo con
+		instrucciones para acceder por primera vez.
+	</Step>
+</Walkthrough>
+
+<Aside type="tip">
+	¿Tienes una lista larga de estudiantes? Busca la opción de **importar
+	desde un archivo** en la parte superior del listado para agregarlos todos
+	de una vez.
+</Aside>
+
+## Agregar un familiar
+
+El proceso es muy similar al de un estudiante: desde la pestaña
+**Familiares**, haz clic en **+ Agregar familiar**, completa sus datos y
+vincúlalo con uno o varios estudiantes. Los familiares vinculados reciben
+los comunicados que envíes desde
+[Gestión de comunicación](/docentes/gestion-comunicacion/).
+
+<Screenshot alt="Formulario para vincular un familiar con uno o más estudiantes" />
+
+## Crear un grupo
+
+Los grupos te permiten organizar estudiantes (por ejemplo, por clase, nivel
+o turno) y asignarles cursos en conjunto en lugar de uno por uno.
+
+<Walkthrough title="Crear un grupo" minutes={2}>
+	<Step title="Ve a la pestaña Grupos">
+		Dentro de **Usuarios**, selecciona la pestaña **Grupos**.
+		<Screenshot alt="Pestaña 'Grupos' dentro del panel de gestión de usuarios" />
+	</Step>
+	<Step title='Haz clic en "+ Nuevo grupo"'>
+		Dale un nombre descriptivo, como "5to grado — Turno mañana".
+		<Screenshot alt="Formulario de creación de un nuevo grupo con campo de nombre" />
+	</Step>
+	<Step title="Agrega estudiantes al grupo">
+		Selecciónalos desde el listado existente, o agrégalos directamente
+		desde aquí si todavía no existen.
+		<Screenshot alt="Selector múltiple de estudiantes para agregar al grupo recién creado" />
+	</Step>
+	<Step title="Asigna cursos al grupo">
+		Elige qué cursos estarán disponibles para todos los miembros del
+		grupo. Podrás modificar esta lista en cualquier momento.
+		<Screenshot alt="Selector de cursos a asignar a un grupo" />
+	</Step>
+</Walkthrough>
+
+## Restablecer el acceso de alguien más
+
+Si un estudiante o familiar no puede acceder, puedes restablecer su
+contraseña desde su perfil dentro del listado correspondiente, sin
+necesidad de que ellos usen el flujo de
+[Inicia sesión y restablece tu contraseña](/introduccion/iniciar-sesion/)
+por sí mismos.
+
+<Screenshot alt="Menú de acciones sobre un estudiante en el listado, con la opción 'Restablecer contraseña'" />
