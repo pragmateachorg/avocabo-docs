@@ -1,0 +1,152 @@
+---
+title: Lecciones de práctica y pruebas calificadas
+description: Por qué la mayoría de tus lecciones no cuenta para la nota, cómo se genera automáticamente una prueba calificada, y qué es el "volcado de memoria" con el que empiezan.
+---
+
+import { Aside, CardGrid, Card } from '@astrojs/starlight/components';
+import Screenshot from '../../../components/Screenshot.astro';
+
+En PragmaTeach no todas las lecciones son iguales: la mayoría son
+**lecciones de práctica** (etiqueta "Práctica") y no cuentan para nada más
+que el propio avance del estudiante, y un grupo más chico son **pruebas
+calificadas** (etiqueta "Prueba") — las únicas cuyo puntaje suma para el
+puntaje del curso y la tabla de posiciones. Esta separación es la versión
+concreta, a nivel de producto, del primer pilar de
+[nuestra filosofía de enseñanza](/diseno-pedagogico/filosofia-de-ensenanza/):
+**aprender haciendo, no memorizando** — que funcione de verdad como
+práctica, tiene que sentirse sin riesgo.
+
+## Lecciones de práctica: la regla, no la excepción
+
+Toda lección que crees — escrita a mano o generada con [Eli](/docentes/eli/)
+— es una lección de práctica salvo que la marques como prueba calificada.
+Los estudiantes pueden repetirla las veces que quieran, y nada de lo que
+respondan ahí suma al puntaje del curso ni a la tabla de posiciones.
+
+<Aside type="tip">
+	Esto no significa que la práctica "no sirva de nada" puertas adentro:
+	cada respuesta sigue actualizando el
+	[dominio](/diseno-pedagogico/glosario/#dominio) del estudiante en las
+	habilidades que evalúa ese ejercicio, exactamente igual que en una
+	prueba calificada — ver
+	[Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/). Lo
+	único que cambia es si esa nota se muestra o no. Por eso un estudiante
+	puede equivocarse, corregir y volver a intentar sin miedo a "quemar" su
+	única oportunidad — que es justo lo que hace que la práctica funcione
+	como práctica.
+</Aside>
+
+## Pruebas calificadas: lo que sí cuenta
+
+Una **prueba calificada** es una lección igual que cualquier otra, con una
+diferencia: su puntaje sí cuenta para el puntaje del curso y la tabla de
+posiciones, y tiene un número limitado de intentos — por defecto **1**,
+que puedes subir a 2 al revisarla.
+
+Puede aparecer de tres formas, y las tres terminan en el mismo lugar — una
+lección marcada como prueba, pendiente de tu revisión:
+
+- **Generación automática por frecuencia.** En los ajustes de tu curso
+  puedes definir la **"Frecuencia de Pruebas Calificadas"**: cada cuántas
+  lecciones de práctica activadas en un módulo, PragmaTeach arma
+  automáticamente un borrador de prueba calificada — por defecto, cada 5.
+  El borrador cubre **todos los temas dados en ese módulo hasta ese
+  momento**, no solo los de las últimas lecciones. Puedes desactivar esta
+  frecuencia (poniéndola en 0) si preferís generar pruebas solo a mano.
+- **"Generar ahora", a demanda.** Disponible en cualquier momento desde un
+  módulo, para cuando un módulo es corto y nunca llegaría a la frecuencia
+  automática, o simplemente quieres una prueba ya.
+- **Marcarla vos mismo.** Podés marcar una lección ya creada como prueba
+  calificada, o activar esa opción al generar una lección nueva con Eli —
+  en ese caso los ejercicios son los que vos elegiste, no un resumen
+  automático del módulo.
+
+<Aside type="note" title="Nunca llega directo al estudiante">
+	Una prueba generada automáticamente **siempre** queda como borrador,
+	pendiente de tu revisión — vas a recibir un aviso para revisarla,
+	editarla o volver a generarla, y solo cuando la actives (como cualquier
+	otra lección) tus estudiantes la van a ver.
+</Aside>
+
+<Screenshot alt="Ajustes del curso mostrando el campo 'Frecuencia de Pruebas Calificadas' y una lección marcada con la etiqueta 'Prueba'" />
+
+## Comparación rápida
+
+| | Lección de práctica | Prueba calificada |
+| --- | --- | --- |
+| Etiqueta que ve el estudiante | Práctica | Prueba |
+| ¿Cuenta para el puntaje del curso / la tabla de posiciones? | No | Sí |
+| Intentos | Ilimitados | 1 por defecto (hasta 2) |
+| Ejercicios | Los que armaste o generaste, sin restricciones | Cobertura acumulada del módulo (si es automática) o los que elegiste (si la marcaste vos) |
+| ¿Necesita tu revisión antes de publicarse? | No, como cualquier lección | Sí, si fue generada automáticamente |
+| ¿Actualiza el dominio del estudiante? | Sí | Sí |
+
+## El volcado de memoria: la primera pregunta de una prueba generada
+
+Toda prueba calificada que PragmaTeach genera automáticamente arranca con
+un ejercicio distinto a todos los demás: en vez de darle opciones para
+elegir, le pide al estudiante *"Escribe todo lo que recuerdes sobre
+[tema]"* — página en blanco, sin pistas.
+
+Es la versión más exigente de "aprender haciendo": reconocer una respuesta
+entre varias opciones es mucho más fácil que reconstruirla de memoria sin
+ayuda — y por eso ese esfuerzo extra deja un aprendizaje más duradero. Por
+la misma razón, **este primer ejercicio no cuenta para la nota**, aunque el
+resto de la prueba sí: es un calentamiento de memoria, no el examen en sí,
+y nadie debería tenerle miedo al ejercicio que más le sirve.
+
+<Aside type="caution" title="Hoy se corrige a mano">
+	A diferencia del resto de la prueba, el volcado de memoria no se
+	autocorrige: queda como una respuesta abierta pendiente de que la
+	revises vos, igual que cualquier tarea de texto libre. Una corrección
+	automática más flexible es algo que todavía no existe.
+</Aside>
+
+<Aside type="caution" title="El enunciado aparece en inglés">
+	Es una limitación conocida, no un error de configuración de tu curso:
+	hoy el enunciado del volcado de memoria se genera siempre en inglés,
+	sin importar el idioma principal de tu curso.
+</Aside>
+
+## Cómo se relaciona esto con la filosofía de PragmaTeach
+
+- **Aprender haciendo, no memorizando** — las lecciones de práctica sin
+  riesgo y el volcado de memoria (la forma más exigente de "hacer") son las
+  dos caras de este mismo pilar.
+- **Dominio, no solo cobertura** — el
+  [dominio](/diseno-pedagogico/glosario/#dominio) se actualiza igual en
+  ambos tipos de lección; que algo "cuente para la nota" y que "cuente como
+  evidencia de aprendizaje" son cosas distintas.
+- **Ritmo individual** — el [aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/)
+  sigue siendo por estudiante en ambos casos; una prueba calificada es un
+  corte puntual y grupal, no reemplaza el seguimiento individual.
+- **La repetición bien espaciada gana** — el repaso programado (ver
+  [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/) y
+  [Repetición espaciada y dominio](/diseno-pedagogico/repeticion-espaciada-y-dominio/))
+  es continuo y a ritmo de cada estudiante; la prueba calificada es
+  puntual y del módulo entero. Conviven: una prepara, la otra mide.
+
+## ¿Qué significa esto para ti como docente?
+
+- **No necesitas calificar cada lección.** Créalas como práctica por
+  defecto — es lo que ya hacés — y dejá que solo las pruebas calificadas
+  lleven nota.
+- **Configura la frecuencia una vez, por curso.** En los ajustes del curso
+  decidís cada cuántas lecciones de práctica querés una prueba automática,
+  o si preferís generarlas solo a mano.
+- **Usa "Generar ahora" en módulos cortos.** Es la manera de asegurarte de
+  que un módulo breve, que nunca llegaría a la frecuencia configurada,
+  también tenga su prueba.
+- **Toda prueba generada pasa por vos antes de llegar al estudiante.**
+  Revisala, editá lo que haga falta, y recién ahí activala.
+- **El volcado de memoria de cada prueba te va a esperar para corregirlo a
+  mano** — no se autocorrige todavía.
+
+## Siguientes pasos
+
+- [Nuestra filosofía de enseñanza](/diseno-pedagogico/filosofia-de-ensenanza/)
+- [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/): cómo
+  se actualiza el dominio en cada intento, calificado o no.
+- [Glosario de términos](/diseno-pedagogico/glosario/)
+- [Las métricas](/docentes/metricas/): para ver el desempeño de tus
+  estudiantes en las pruebas calificadas.

@@ -77,6 +77,14 @@ export default defineConfig({
 							translations: { en: 'Spaced repetition & mastery', de: 'Spaced Repetition & Beherrschung' },
 							slug: 'diseno-pedagogico/repeticion-espaciada-y-dominio',
 						},
+						{
+							label: 'Lecciones de práctica y pruebas calificadas',
+							translations: {
+								en: 'Practice lessons & graded tests',
+								de: 'Übungslektionen & bewertete Tests',
+							},
+							slug: 'diseno-pedagogico/lecciones-de-practica-y-calificadas',
+						},
 					],
 				},
 				{
