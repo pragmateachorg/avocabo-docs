@@ -6,31 +6,34 @@ description: Cómo los familiares siguen el avance de un estudiante en PragmaTea
 import { Aside } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-Como familiar, puedes ver el progreso de cada estudiante vinculado a tu
-cuenta sin necesidad de pedirle su usuario o contraseña.
+Como familiar ves el progreso de cada estudiante vinculado a tu cuenta, sin
+necesitar su usuario ni su contraseña.
 
-<Screenshot alt="Panel de familiar mostrando el progreso de un estudiante vinculado en sus cursos" />
+## Un vistazo a cada uno
 
-## Si tienes más de un hijo o hija vinculado/a
+**Inicio** muestra una tarjeta por estudiante, con el avance **general** y el
+de **esta semana**. Si tienes más de un hijo o hija, aparecen una debajo de la
+otra.
 
-Cambia entre ellos desde el selector en la parte superior del panel. Cada
-uno tiene su propio progreso, independiente del de sus hermanos.
+<Screenshot phone src="/screenshots/familia-inicio.png" alt="Tarjetas de progreso de dos estudiantes vinculados" />
 
-<Screenshot ratio="16/6" alt="Selector para cambiar entre distintos estudiantes vinculados a la cuenta familiar" />
+## El detalle
 
-## Qué vas a ver
+Toca una tarjeta para ver:
 
-- **Cursos asignados** y cuánto se avanzó en cada uno (porcentaje de
-  lecciones completadas).
-- **Actividad reciente**: cuándo fue la última vez que practicó.
+- **Últimos 7 días**: lecciones activadas, completadas y el porcentaje.
+- **Progreso general**: cursos inscritos y lecciones completadas.
+- **Desglose por curso**: el avance en cada curso.
+
+<Screenshot phone src="/screenshots/familia-detalle.png" alt="Detalle de progreso de una estudiante con los últimos siete días" />
 
 <Aside type="note">
-	No verás las respuestas exactas que dio tu hijo o hija en cada ejercicio,
-	solo su progreso general — un nivel de detalle mayor lo ve su docente en
+	Aquí no ves las respuestas de cada ejercicio. Ese detalle lo ve su docente en
 	[Las métricas](/docentes/metricas/).
 </Aside>
 
+Si falta un hijo o hija, pide a la institución que lo vincule a tu cuenta.
+
 ## Siguientes pasos
 
-- [Comunicados](/estudiantes/comunicados/): avisos enviados por la
-  institución.
+- [Comunicados](/estudiantes/comunicados/): los avisos de la institución.

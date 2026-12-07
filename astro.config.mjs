@@ -195,73 +195,9 @@ export default defineConfig({
 						},
 					],
 				},
-				{
-					label: 'PragmaTeach Studio',
-					translations: { en: 'PragmaTeach Studio', de: 'PragmaTeach Studio' },
-					items: [
-						{
-							label: '¿Qué es PragmaTeach Studio?',
-							translations: { en: 'What is PragmaTeach Studio?', de: 'Was ist PragmaTeach Studio?' },
-							slug: 'studio/que-es-studio',
-						},
-						{
-							label: 'Tipos de recursos',
-							translations: { en: 'Resource types', de: 'Arten von Ressourcen' },
-							slug: 'studio/tipos-de-recursos',
-						},
-						{
-							label: 'Crea una presentación',
-							translations: { en: 'Create a presentation', de: 'Erstelle eine Präsentation' },
-							slug: 'studio/crea-una-presentacion',
-						},
-						{
-							label: 'Crea otros recursos con Eli',
-							translations: { en: 'Create other resources with Eli', de: 'Weitere Ressourcen mit Eli erstellen' },
-							slug: 'studio/crea-otros-recursos',
-						},
-						{
-							label: 'Edita tu recurso',
-							translations: { en: 'Edit your resource', de: 'Bearbeite deine Ressource' },
-							slug: 'studio/edita-con-el-asistente',
-						},
-						{
-							label: 'Inserta el recurso en tu curso',
-							translations: { en: 'Insert into your course', de: 'In deinen Kurs einfügen' },
-							slug: 'studio/inserta-el-recurso',
-						},
-					],
-				},
-				{
-					label: 'PragmaTeach Live',
-					translations: { en: 'PragmaTeach Live', de: 'PragmaTeach Live' },
-					items: [
-						{
-							label: '¿Qué es PragmaTeach Live?',
-							translations: { en: 'What is PragmaTeach Live?', de: 'Was ist PragmaTeach Live?' },
-							slug: 'live/que-es-live',
-						},
-						{
-							label: 'Programar una clase en vivo',
-							translations: { en: 'Schedule a live class', de: 'Eine Live-Klasse planen' },
-							slug: 'live/programar-una-clase',
-						},
-						{
-							label: 'Cómo se unen tus estudiantes y familiares',
-							translations: { en: 'How students & families join', de: 'So treten Schüler:innen & Familien bei' },
-							slug: 'live/como-se-unen',
-						},
-						{
-							label: 'Durante la clase',
-							translations: { en: 'During the class', de: 'Während der Klasse' },
-							slug: 'live/durante-la-clase',
-						},
-						{
-							label: 'Grabaciones de clases pasadas',
-							translations: { en: 'Recordings of past classes', de: 'Aufzeichnungen vergangener Klassen' },
-							slug: 'live/grabaciones',
-						},
-					],
-				},
+				// Studio and Live are hidden for now. Their pages are kept with
+				// `draft: true`; to bring them back, remove that line and restore
+				// the two sidebar groups from git history.
 			],
 		}),
 	],

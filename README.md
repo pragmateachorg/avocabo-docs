@@ -22,8 +22,8 @@ src/
 │   ├── diseno-pedagogico/           # the "why" — teaching philosophy, adaptive learning
 │   ├── docentes/                    # teacher/admin app
 │   ├── estudiantes/                 # student & family app (same app, role-based UI)
-│   ├── studio/                      # PragmaTeach Studio (6 resource kinds: decks, sims, etc.)
-│   └── live/                        # PragmaTeach Live (live classes) — ⚠️ draft, unverified
+│   ├── studio/                      # PragmaTeach Studio — hidden (draft: true)
+│   └── live/                        # PragmaTeach Live — hidden (draft: true), unverified
 ├── components/
 │   ├── Walkthrough.astro            # interactive step-by-step guide
 │   ├── Step.astro                   # one step inside a <Walkthrough>
@@ -74,7 +74,7 @@ import Step from '../../../components/Step.astro';
 
 ## Screenshots
 
-Teacher/admin pages use real screenshots from the dashboard. The rest are
+Teacher, student and family pages use real screenshots. The rest are
 still placeholders: see **[SCREENSHOTS.md](./SCREENSHOTS.md)** for the pending
 list.
 
