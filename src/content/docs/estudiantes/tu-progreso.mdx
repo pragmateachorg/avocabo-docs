@@ -1,33 +1,47 @@
 ---
 title: Tu progreso
-description: Cómo ver tu avance dentro de cada curso en PragmaTeach.
+description: Tus cursos, lecciones y avance en la aplicación de estudiantes.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-Dentro de cada curso puedes ver cuánto llevas avanzado: qué porcentaje de
-las lecciones completaste.
+## Tus cursos
 
-<Screenshot alt="Vista de un curso mostrando el porcentaje de lecciones completadas" />
+En **Cursos** ves cada curso con las lecciones completadas y su porcentaje.
+Puedes buscar o filtrar los que están en progreso o completados.
+
+<Screenshot phone src="/screenshots/alumno-cursos.png" alt="Lista Mis Cursos con el porcentaje de avance de cada uno" />
+
+## Dentro de un curso
+
+Arriba está tu **Progreso**: lecciones completadas, en progreso y pendientes.
+También encuentras los archivos del curso (**Drive**) y tu
+posición en el curso (**Ver posiciones**).
+
+<Screenshot phone src="/screenshots/alumno-curso-progreso.png" alt="Portada de un curso con la tarjeta de progreso" />
+
+Más abajo, el plan del curso muestra módulos y lecciones. **Aquí estás** marca
+por dónde seguir.
+
+<Screenshot phone src="/screenshots/alumno-curso-plan.png" alt="Plan del curso con una lección completada y otra pendiente" />
+
+## Hacer una lección
+
+Pulsa el botón de reproducir de una lección. Los ejercicios aparecen de a uno
+y la barra de arriba muestra cuántos llevas.
+
+<Screenshot phone src="/screenshots/alumno-leccion.png" alt="Ejercicio de una lección para clasificar palabras en dos categorías" />
 
 <Aside type="note">
-	Este porcentaje refleja cuánto **recorriste** del curso, no cuánto
-	**dominas** cada tema — eso es algo distinto que PragmaTeach calcula por
-	dentro (ver [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/))
-	pero no te muestra como una nota o puntaje.
+	El porcentaje del curso refleja cuánto **recorriste**, no cuánto
+	**dominas** cada tema. Cuáles puntuaciones cuentan para la nota se explica en
+	[Lecciones de práctica y pruebas calificadas](/diseno-pedagogico/lecciones-de-practica-y-calificadas/).
 </Aside>
 
-## Tu práctica
+## Siguientes pasos
 
-Tampoco vas a ver una calificación en tu práctica — en ninguna de las dos:
-
-- Para lo que capturaste en
-  [Conceptos y vocabulario](/estudiantes/conceptos-vocabulario/), vas a
-  ver cuántos términos se están por olvidar. Por qué está diseñado así en
-  [Repetición espaciada y dominio](/diseno-pedagogico/repeticion-espaciada-y-dominio/).
-- Para las habilidades de tus lecciones, vas a ver cuánto hay para repasar
-  y cuánto para avanzar en
-  [Práctica de habilidades](/estudiantes/repaso-de-habilidades/). Por qué
-  — incluida la graduación de las habilidades que ya dominas — en
-  [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
+- [Conceptos y vocabulario](/estudiantes/conceptos-vocabulario/): repasa lo
+  que guardaste.
+- [Práctica de habilidades](/estudiantes/repaso-de-habilidades/): repasa y
+  avanza con ejercicios de tus lecciones.

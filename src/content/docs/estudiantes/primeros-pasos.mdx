@@ -1,63 +1,74 @@
 ---
 title: Primeros pasos
-description: Qué ver después de iniciar sesión, seas estudiante o familiar.
+description: Qué ves después de iniciar sesión, seas estudiante o familiar.
 ---
 
 import { CardGrid, Card } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-Estudiantes y familiares comparten la misma aplicación — lo que ves al
-entrar depende de con qué cuenta iniciaste sesión. Si todavía no tienes
-acceso, pídeselo a tu docente o administrador/a (ver
-[Roles y accesos](/introduccion/roles-y-accesos/)); si ya tienes tu cuenta,
-empieza en [Inicia sesión](/introduccion/iniciar-sesion/).
+Estudiantes y familiares usan la misma aplicación: lo que ves al entrar
+depende de tu cuenta. Si todavía no tienes acceso, pídeselo a tu docente o
+administrador/a (ver [Roles y accesos](/introduccion/roles-y-accesos/)); si ya
+tienes tu cuenta, empieza en [Inicia sesión](/introduccion/iniciar-sesion/).
 
-## Si iniciaste sesión como estudiante
+## Si eres estudiante
 
-Verás tus cursos asignados y, en la pantalla principal, tus tarjetas de
-práctica: cuántos términos o conceptos capturados se están por olvidar, y
-—por cada curso— una sesión de práctica de habilidades que mezcla repaso
-con contenido nuevo para el que ya estás listo/a. Son dos mecanismos
-distintos; cada tarjeta desaparece sola cuando no hay nada pendiente en
-ella.
+La pantalla **Inicio** reúne lo del día:
 
-<Screenshot ratio="9/16" alt="Pantalla principal de un estudiante mostrando sus cursos y las tarjetas de práctica" />
+- Tu **racha** de días seguidos y las lecciones de **esta semana**.
+- **Hoy**: las lecciones pendientes y las que ya completaste, con su
+  puntuación.
+- Más abajo, tus tarjetas de práctica (cuando hay algo para practicar) y las
+  **Próximas lecciones**.
+- Abajo de todo, el campo **Explícame un concepto…**
+
+<Screenshot phone src="/screenshots/alumno-inicio.png" alt="Pantalla Inicio de un estudiante con la racha, las lecciones de la semana y la lista de hoy" />
+
+La barra inferior te lleva a **Inicio**, **Cursos**, **Páginas** y **Chat**.
+En **Inicio** puedes pasar a la pestaña **Calendario** para ver lo que viene.
+
+<Screenshot phone src="/screenshots/alumno-calendario.png" alt="Calendario mensual con puntos en los días que tienen eventos" />
+
+Arriba a la derecha, la campana abre tu **Actividad** (por ejemplo, los
+comunicados) y tus **Tareas**; el ícono de persona abre tu perfil, donde
+cambias el idioma, el modo oscuro y los recordatorios.
+
+<Screenshot phone src="/screenshots/alumno-actividad.png" alt="Actividad de un estudiante con dos comunicados sin leer" />
 
 <CardGrid>
 	<Card title="📚 Conceptos y vocabulario">
-		Cómo capturar y practicar tu repaso diario de términos y conceptos.
+		Pregunta qué significa algo, guárdalo y repásalo.
 
 		[Ver cómo →](/estudiantes/conceptos-vocabulario/)
 	</Card>
 	<Card title="🎯 Práctica de habilidades">
-		Repaso y avance en una sola sesión, con ejercicios reales de tus
-		lecciones — y las habilidades dominadas se gradúan.
+		Repaso y avance en una sola sesión, con ejercicios de tus lecciones.
 
 		[Ver cómo →](/estudiantes/repaso-de-habilidades/)
 	</Card>
 	<Card title="📈 Tu progreso">
-		Cómo interpretar tu propio avance dentro de cada curso.
+		Tus cursos, lecciones y avance.
 
 		[Ver cómo →](/estudiantes/tu-progreso/)
 	</Card>
 </CardGrid>
 
-## Si iniciaste sesión como familiar
+## Si eres familiar
 
-Verás el progreso de cada estudiante vinculado a tu cuenta y los
-comunicados enviados por la institución — no verás pantallas de práctica ni
-ejercicios, esas son exclusivas de la cuenta del estudiante.
+Tu pantalla **Inicio** muestra el progreso de cada estudiante vinculado a tu
+cuenta, y la pestaña **Notificaciones** reúne los comunicados. No verás
+lecciones ni ejercicios: son de la cuenta del estudiante.
 
-<Screenshot ratio="9/16" alt="Pantalla principal de un familiar mostrando el progreso de un estudiante vinculado" />
+<Screenshot phone src="/screenshots/familia-inicio.png" alt="Pantalla Inicio de un familiar con una tarjeta de progreso por cada hijo o hija" />
 
 <CardGrid>
 	<Card title="👪 El progreso de tus hijos e hijas">
-		Cómo leer el avance de cada estudiante vinculado a tu cuenta.
+		Cómo leer el avance de cada estudiante.
 
 		[Ver cómo →](/estudiantes/progreso-de-tus-hijos/)
 	</Card>
 	<Card title="📣 Comunicados">
-		Dónde encontrar los avisos enviados por la institución.
+		Dónde están los avisos de la institución.
 
 		[Ver cómo →](/estudiantes/comunicados/)
 	</Card>

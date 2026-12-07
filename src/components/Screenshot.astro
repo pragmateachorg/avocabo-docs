@@ -14,12 +14,14 @@ interface Props {
 	src?: string;
 	caption?: string;
 	ratio?: string;
+	/** Portrait capture from the students app: shown narrow and centred. */
+	phone?: boolean;
 }
 
-const { alt, src, caption, ratio = '16/9' } = Astro.props;
+const { alt, src, caption, ratio = '16/9', phone } = Astro.props;
 ---
 
-<figure class="screenshot-placeholder not-content" data-filled={src ? '' : undefined} style={src ? undefined : `aspect-ratio:${ratio}`}>
+<figure class="screenshot-placeholder not-content" data-filled={src ? '' : undefined} data-phone={phone ? '' : undefined} style={src ? undefined : `aspect-ratio:${ratio}`}>
 	{
 		src ? (
 			<a href={src} target="_blank" rel="noopener" title="Ver la imagen en tamaño completo">

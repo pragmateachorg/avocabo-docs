@@ -273,6 +273,11 @@ button.walkthrough-start:hover,
 	border-style: solid;
 }
 
+.screenshot-placeholder[data-phone] {
+	max-width: 19rem;
+	margin-inline: auto;
+}
+
 .screenshot-placeholder a {
 	display: block;
 	cursor: zoom-in;
