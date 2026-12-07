@@ -1,65 +1,55 @@
 ---
 title: Cómo utilizar Eli (nuestra inteligencia artificial)
-description: El asistente de inteligencia artificial de PragmaTeach para docentes y administradores.
+description: Pregunta por tus estudiantes y crea contenido conversando con Eli.
 ---
 
-import { Aside, CardGrid, Card } from '@astrojs/starlight/components';
+import { Aside } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-**Eli** es el asistente de inteligencia artificial integrado en
-PragmaTeach. Está pensado para ayudarte a crear y mejorar contenido más
-rápido, y para resolver dudas sobre tus cursos sin salir de la plataforma.
-
-<Screenshot alt="Panel de chat de Eli abierto al costado del editor de curso" />
+**Eli** es el asistente de inteligencia artificial de PragmaTeach.
 
 ## Cómo abrir a Eli
 
-Busca el ícono de Eli (una estrella) en la barra lateral o dentro del
-editor de curso. Puedes conversar con Eli en lenguaje natural, como lo
-harías con cualquier asistente.
+- Escribe en **Pregúntale a Eli lo que quieras…** en la pantalla principal.
+- Pulsa el botón flotante de Eli, abajo a la derecha, en muchas secciones.
+- Dentro de un curso, Eli ocupa el centro de la pantalla y ya conoce sus
+  materiales, lecciones y estudiantes.
 
-## Qué puede hacer Eli por ti
+<Screenshot src="/screenshots/eli-pantalla.png" alt="Pantalla de Eli con el historial de chats y ejemplos de lo que puede hacer" />
 
-<CardGrid>
-	<Card title="✍️ Redactar contenido">
-		Pídele un borrador de lección, una explicación de un tema o un
-		conjunto de ejercicios sobre algo puntual.
-	</Card>
-	<Card title="🎯 Sugerir ejercicios">
-		Eli puede proponer distintos tipos de ejercicios para reforzar un
-		concepto que tus estudiantes están teniendo dificultad en dominar.
-	</Card>
-	<Card title="📊 Explicar métricas">
-		Pregúntale, por ejemplo, "¿qué estudiantes están más atrasados en este
-		curso?" y Eli te lo resume.
-	</Card>
-	<Card title="🧭 Guiarte dentro de la plataforma">
-		Si no encuentras una sección o no sabes cómo hacer algo, pregúntale a
-		Eli directamente.
-	</Card>
-</CardGrid>
+Con **@** puedes mencionar páginas o cursos para que Eli los tenga en cuenta.
+Tus conversaciones quedan en el historial.
 
-## Ejemplo de uso
+## Preguntar por tus estudiantes
 
-<Screenshot alt="Conversación de ejemplo con Eli pidiendo un borrador de lección sobre un tema específico" />
+<Screenshot src="/screenshots/eli-respuesta.png" alt="Eli responde qué estudiantes van atrasados en un curso con una tabla de progreso" />
 
-Cuando Eli genera contenido (por ejemplo, una lección nueva o un conjunto
-de ejercicios), te mostrará una **tarjeta de aprobación** para que revises
-el resultado antes de que se aplique a tu curso. Nada se publica sin tu
-confirmación.
+## Crear contenido
 
-<Screenshot alt="Tarjeta de aprobación de Eli mostrando el contenido propuesto con botones Aceptar y Rechazar" />
+Pídele una lección, módulos, ejercicios o una página.
 
-<Aside type="tip">
-	Eli funciona mejor con pedidos concretos: en lugar de "ayúdame con este
-	tema", prueba con "genera 5 ejercicios de opción múltiple sobre la
-	fotosíntesis, para 6to grado".
+### Cuando pide confirmación
+
+Antes de generar varias cosas a la vez, o de hacer cambios que no se pueden
+deshacer, Eli muestra una tarjeta con lo que va a hacer. Nada ocurre hasta
+que pulses **Aprobar**; con **Ahora no** lo descartas.
+
+<Screenshot src="/screenshots/eli-confirmacion.png" alt="Tarjeta 'Necesita tu confirmación' de Eli con los botones Ahora no y Aprobar" />
+
+### Tareas en segundo plano
+
+Los pedidos puntuales, como crear una lección, pueden empezar sin
+confirmación. Verás una tarjeta de progreso y puedes seguir trabajando.
+
+<Screenshot src="/screenshots/eli-progreso.png" alt="Eli informa que está generando una lección y muestra la tarjeta de progreso" />
+
+<Aside type="caution" title="Revisa siempre lo que se genera">
+	La inteligencia artificial puede equivocarse. Revisa el contenido antes de
+	[activar la lección](/docentes/lecciones-y-ejercicios/#activar-una-lección).
 </Aside>
 
-## Tareas que toman tiempo
-
-Algunas tareas (como generar una lección completa) se procesan en segundo
-plano. Verás una tarjeta de progreso mientras Eli trabaja, y podrás seguir
-usando PragmaTeach normalmente mientras tanto.
-
-<Screenshot alt="Tarjeta de tarea en progreso de Eli mostrando una barra de avance" />
+<Aside type="tip">
+	Los pedidos concretos funcionan mejor: en lugar de "ayúdame con este tema",
+	prueba "crea una lección sobre fracciones equivalentes en el módulo
+	Fracciones de Matemática 5.º".
+</Aside>

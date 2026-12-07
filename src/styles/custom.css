@@ -269,6 +269,15 @@ button.walkthrough-start:hover,
 	background: var(--pt-surface);
 }
 
+.screenshot-placeholder[data-filled] {
+	border-style: solid;
+}
+
+.screenshot-placeholder a {
+	display: block;
+	cursor: zoom-in;
+}
+
 .screenshot-placeholder-inner {
 	display: flex;
 	flex-direction: column;

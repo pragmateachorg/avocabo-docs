@@ -1,6 +1,6 @@
 ---
 title: Crea tu primer curso
-description: Guía interactiva para armar tu primer curso en PragmaTeach, de principio a fin.
+description: Guía interactiva para crear un curso, asignarle estudiantes y activarlo.
 ---
 
 import Walkthrough from '../../../components/Walkthrough.astro';
@@ -8,75 +8,76 @@ import Step from '../../../components/Step.astro';
 import Screenshot from '../../../components/Screenshot.astro';
 import { Aside } from '@astrojs/starlight/components';
 
-Un curso es donde vive todo tu contenido: sus módulos, lecciones,
-ejercicios y el progreso de cada estudiante. Esta guía te lleva desde un
-panel vacío hasta un curso listo para compartir.
+Un curso es donde vive tu contenido: módulos, lecciones, ejercicios y el
+progreso de cada estudiante.
 
 <Aside type="tip" title="Antes de empezar">
-	No necesitas tener todo el contenido listo para crear el curso. Puedes
-	empezar con la estructura y completar los módulos y lecciones después —
-	incluso puedes pedirle ayuda a [Eli](/docentes/eli/) para generar
-	contenido inicial.
+	No necesitas tener el contenido listo. Puedes crear el curso vacío y
+	completarlo después, a mano o con ayuda de [Eli](/docentes/eli/).
 </Aside>
 
-<Walkthrough title="Crea tu primer curso" minutes={5}>
-	<Step title="Abre el panel de cursos">
-		Desde el menú lateral, entra a **Cursos**. Ahí verás todos los cursos a
-		los que tienes acceso.
-		<Screenshot alt="Menú lateral con la opción 'Cursos' resaltada, y el panel de cursos a la derecha" />
+## Crear el curso
+
+<Walkthrough title="Crea tu primer curso" minutes={3}>
+	<Step title="Abre Cursos y pulsa «Crear Curso»">
+		El botón está junto al buscador de la sección **Cursos** y también en la
+		pantalla principal.
+		<Screenshot src="/screenshots/cursos-lista.png" alt="Sección Cursos con las tarjetas de los cursos y el botón Crear Curso" />
 	</Step>
-	<Step title="Haz clic en 'Nuevo curso'">
-		Busca el botón **+ Nuevo curso** en la esquina superior del panel.
-		<Screenshot alt="Panel de cursos con el botón '+ Nuevo curso' resaltado" />
+	<Step title="Describe lo que quieres enseñar">
+		Escribe en pocas palabras de qué trata el curso y para quién es, y pulsa
+		**Continuar**. Si prefieres completar todo a mano, pulsa **Omitir**.
+		<Screenshot src="/screenshots/curso-describir.png" alt="Pantalla 'Describe tu curso' con el texto de ejemplo y los botones Omitir y Continuar" />
 	</Step>
-	<Step title="Dale un nombre y una descripción">
-		Elige un nombre claro para tus estudiantes (por ejemplo, "Matemática
-		5to grado — Turno mañana" o "Inglés A1 — Grupo tarde") y, si quieres,
-		agrega una imagen de portada.
-		<Screenshot alt="Formulario de creación de curso con campos para nombre, descripción e imagen de portada" />
+	<Step title="Revisa tipo, materia y datos del curso">
+		Elige entre **Curso de Idiomas** y **Curso Específico**, selecciona la
+		materia y revisa el título y la descripción.
+		<Screenshot src="/screenshots/curso-revisar.png" alt="Pantalla 'Revisar y crear curso' con el tipo de curso, la materia y la información del curso" />
 	</Step>
-	<Step title="Define el idioma del contenido">
-		Selecciona el idioma en el que estará escrito el contenido del curso.
-		Este idioma es independiente del idioma en el que cada usuario configuró
-		su aplicación.
-		<Screenshot alt="Selector de idioma del contenido del curso durante la creación" />
-	</Step>
-	<Step title="Sube tus materiales de referencia (opcional)">
-		En el paso **Materiales del Curso**, puedes subir documentos de
-		referencia (PDFs, apuntes). PragmaTeach extrae temas de ahí para
-		ayudarte a generar contenido; también puedes saltear este paso y
-		armar todo a mano.
-		<Screenshot alt="Paso 'Materiales del Curso' durante la creación del curso, con la opción de subir documentos de referencia" />
-	</Step>
-	<Step title="Agrega tu primer módulo y lección">
-		Dentro del curso recién creado, agrega un **módulo** — una unidad
-		temática — y, dentro de él, tu primera **lección**: ahí es donde
-		vivirán los ejercicios que verán tus estudiantes. Puedes asociar
-		alguno de tus materiales de referencia a la lección desde su pestaña
-		**Referencias**.
-		<Screenshot alt="Vista del curso recién creado mostrando su primer módulo y lección" />
-	</Step>
-	<Step title="Revisa la vista de estudiante">
-		Antes de publicar, usa el botón **Vista de estudiante** para confirmar
-		que todo se ve y funciona como esperas.
-		<Screenshot alt="Botón 'Vista de estudiante' en la barra superior del editor de curso" />
-	</Step>
-	<Step title="Publica tu curso">
-		Cuando estés conforme, haz clic en **Publicar**. El curso quedará
-		visible para los grupos o estudiantes que asignes en
-		[Gestión de usuarios](/docentes/gestion-usuarios/).
-		<Screenshot alt="Botón 'Publicar' en la barra superior del editor de curso, junto a un indicador de estado 'Borrador'" />
+	<Step title="Define el público y los idiomas">
+		El **idioma principal** es el del contenido, y es independiente del
+		idioma en que cada persona usa la aplicación. Puedes sumar un idioma de
+		traducción. Termina con **Crear Curso**.
+		<Screenshot src="/screenshots/curso-idiomas.png" alt="Selección del grupo de edad, el idioma principal y el idioma de traducción" />
 	</Step>
 </Walkthrough>
 
-## Después de crear tu curso
+## Conoce la pantalla del curso
 
-- Sigue sumando módulos y lecciones para organizar el contenido pedagógico
-  del curso.
-- Entiende cómo PragmaTeach adapta la práctica de cada estudiante en
-  [Aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
-- Invita a tus estudiantes desde [Gestión de usuarios](/docentes/gestion-usuarios/).
-- Sigue el progreso del curso en [Las métricas](/docentes/metricas/).
-- Usa [Las páginas](/docentes/las-paginas/) para notas o guías
-  complementarias — es una herramienta aparte, no forma parte de la
-  estructura del curso.
+<Screenshot src="/screenshots/curso-vista.png" alt="Vista de un curso con módulos y lecciones a la izquierda, Eli en el centro y los paneles de contenido a la derecha" />
+
+- **Izquierda**: los módulos y sus lecciones. Con **+** añades contenido.
+- **Centro**: [Eli](/docentes/eli/), que conoce los materiales, las lecciones
+  y los estudiantes de este curso.
+- **Derecha, pestaña Contenido**:
+  - **Drive**: archivos que compartes con tus estudiantes.
+  - **Páginas**: páginas del curso para estudiantes.
+  - **Materiales**: documentos de referencia que se indexan para que Eli los use.
+  - **Clases en Vivo**: próximas clases, anteriores y sus reseñas.
+  - **Corregir tareas**: sesiones de corrección.
+- **Derecha, pestaña Acerca de**: datos del curso, programa, usuarios y
+  rendimiento.
+
+## Asignar docentes y estudiantes
+
+En la pestaña **Acerca de**, abre **Usuarios**. Ahí sumas docentes y añades
+**grupos de estudiantes**. Los grupos se crean en
+[Usuarios y grupos](/docentes/gestion-usuarios/).
+
+<Screenshot src="/screenshots/curso-usuarios.png" alt="Panel Usuarios del curso con la lista de docentes y los grupos de estudiantes" />
+
+## Activar el curso
+
+Un curso nuevo está **inactivo** (en la pantalla principal aparece como
+borrador). Para que llegue a tus estudiantes, abre **Acciones → Activar**.
+
+<Screenshot src="/screenshots/curso-activar.png" alt="Menú Acciones de un curso inactivo con las opciones Detalles del Curso, Activar y Clonar Curso" />
+
+<Aside type="caution" title="Hay que activar dos cosas">
+	El curso activo queda disponible para los grupos que asignaste, pero cada
+	**lección** permanece oculta hasta que también la actives. Ver
+	[Lecciones y ejercicios](/docentes/lecciones-y-ejercicios/#activar-una-lección).
+</Aside>
+
+Desde el mismo menú puedes **Desactivar**, **Hacer Público** o **Clonar** un
+curso.

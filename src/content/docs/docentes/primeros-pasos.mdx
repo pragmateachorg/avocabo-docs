@@ -1,48 +1,65 @@
 ---
 title: Primeros pasos
-description: Crea tu primer curso y velo como estudiante, apenas iniciada tu sesión.
+description: Reconoce la pantalla principal y sigue el camino más corto desde un curso vacío hasta tus estudiantes.
 ---
 
+import { Aside } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-Esta página asume que ya iniciaste sesión — si no, ve primero a
+Esta página asume que ya iniciaste sesión. Si no, ve primero a
 [Inicia sesión y restablece tu contraseña](/introduccion/iniciar-sesion/).
-Aquí resumimos el camino más corto para familiarizarte con la plataforma:
-crear tu primer curso y verlo desde la perspectiva de un estudiante.
 
-Al entrar por primera vez llegarás al **panel principal**, donde verás tus
-cursos, tus grupos y accesos directos a las secciones más usadas.
+## La pantalla principal
 
-<Screenshot alt="Panel principal del docente recién iniciada la sesión, con el menú lateral y la lista de cursos vacía" />
+<Screenshot src="/screenshots/panel-principal.png" alt="Panel principal con el menú lateral, el cuadro para preguntar a Eli, las cifras de la institución, la lista de cursos y la actividad reciente" />
 
-## 1. Crea tu primer curso
+- **Menú lateral**: tus secciones de trabajo. El logo de arriba te devuelve a
+  esta pantalla.
+- **Pregúntale a Eli**: escribe un pedido o una duda y se abre una
+  conversación con [Eli](/docentes/eli/).
+- **Todos los cursos**: filtra entre activos, borradores y archivados.
+- **Barra superior**: buscador, notificaciones, idioma de la aplicación y tu
+  menú de perfil.
 
-Un curso es el contenedor de todo tu contenido: módulos, lecciones,
-ejercicios y el progreso de tus estudiantes. Te recomendamos crear uno de
-práctica para familiarizarte con el editor antes de lanzar tu curso real.
+## Qué hay en el menú lateral
 
-Sigue la guía interactiva completa: [Crea tu primer curso](/docentes/crea-tu-primer-curso/).
+| Sección | Para qué sirve | Quién la ve |
+| --- | --- | --- |
+| **Cursos** | [Crear cursos](/docentes/crea-tu-primer-curso/) y su contenido | Docentes y administración |
+| **Calendario** | [Eventos de cursos y de la institución](/docentes/calendario/) | Docentes y administración |
+| **Horarios** | [El horario semanal](/docentes/horarios/) | Docentes y administración, si la institución lo activó |
+| **Páginas** | [Documentos colaborativos](/docentes/las-paginas/) | Docentes y administración |
+| **Chat** | [Salas de conversación](/docentes/gestion-comunicacion/#chat) | Docentes y administración |
+| **Usuarios** | [Personas y grupos](/docentes/gestion-usuarios/) | Docentes y administración |
+| **Comunicados** | [Avisos a la comunidad](/docentes/gestion-comunicacion/) | Solo administración |
+| **Métricas** | [Cifras de toda la institución](/docentes/metricas/) | Solo administración |
+| **Studio** | [Presentaciones y recursos interactivos](/studio/que-es-studio/) | Docentes y administración |
 
-## 2. Visualízalo como estudiante
+## La guía dentro de la aplicación
 
-Antes de compartir un curso, revisa cómo lo experimentará un estudiante:
-qué tan claras son las instrucciones, si los ejercicios cargan
-correctamente y si el orden de los módulos y lecciones tiene sentido.
+PragmaTeach incluye un recorrido llamado **Primeros pasos** que te acompaña
+mientras trabajas. Se abre desde el ícono de ayuda (**?**) de la barra
+superior.
 
-Busca el botón **Vista de estudiante** (o **Previsualizar**) en la barra
-superior del editor de curso.
+<Screenshot src="/screenshots/guia-primeros-pasos.png" alt="Recorrido 'Primeros pasos' con seis tareas: crear un curso, añadir un módulo, una lección y un ejercicio, activar la lección y verlo como estudiante" />
 
-<Screenshot alt="Botón 'Vista de estudiante' en la barra superior del editor de curso, junto al botón de publicar" />
+Son seis pasos:
 
-Al activarlo, la interfaz cambia para mostrarte exactamente lo que vería un
-estudiante: mismos textos, mismos ejercicios, mismo orden — pero sin afectar
-el progreso real de nadie.
+1. [Crea tu primer curso](/docentes/crea-tu-primer-curso/).
+2. Añade un módulo.
+3. Añade una lección.
+4. [Añade un ejercicio](/docentes/lecciones-y-ejercicios/).
+5. **Activa la lección**: hasta entonces tus estudiantes no la ven.
+6. Míralo como estudiante.
 
-<Screenshot alt="Vista previa de un curso desde la perspectiva de un estudiante, mostrando una lección" />
+## Ver lo que ven tus estudiantes
 
-## Siguientes pasos
+Abre tu menú de perfil (arriba a la derecha) y elige
+**Abrir app de estudiantes**.
 
-- [Cómo sacar el mejor provecho de PragmaTeach](/docentes/mejores-practicas/)
-- [Gestión de usuarios](/docentes/gestion-usuarios/) para invitar a tus estudiantes reales
-- [¿Por qué funciona así?](/diseno-pedagogico/filosofia-de-ensenanza/) — la
-  idea pedagógica detrás de PragmaTeach
+<Screenshot src="/screenshots/menu-perfil.png" alt="Menú de perfil con las opciones Modo oscuro, Configuración, Suscripción, Documentación, Abrir app de estudiantes, Soporte y Ayuda y Salir" />
+
+<Aside type="note">
+	**Configuración** y **Suscripción** corresponden a la administración de la
+	institución. Ver [Configuración de la institución](/docentes/configuracion/).
+</Aside>

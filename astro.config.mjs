@@ -105,9 +105,24 @@ export default defineConfig({
 							slug: 'docentes/crea-tu-primer-curso',
 						},
 						{
+							label: 'Lecciones y ejercicios',
+							translations: { en: 'Lessons & exercises', de: 'Lektionen & Übungen' },
+							slug: 'docentes/lecciones-y-ejercicios',
+						},
+						{
 							label: 'Cómo sacar el mejor provecho de PragmaTeach',
 							translations: { en: 'Getting the most out of PragmaTeach', de: 'So nutzt du PragmaTeach optimal' },
 							slug: 'docentes/mejores-practicas',
+						},
+						{
+							label: 'El calendario',
+							translations: { en: 'Calendar', de: 'Kalender' },
+							slug: 'docentes/calendario',
+						},
+						{
+							label: 'Horarios',
+							translations: { en: 'Timetable', de: 'Stundenplan' },
+							slug: 'docentes/horarios',
 						},
 						{
 							label: 'Las páginas',
@@ -115,19 +130,24 @@ export default defineConfig({
 							slug: 'docentes/las-paginas',
 						},
 						{
-							label: 'Gestión de usuarios',
-							translations: { en: 'User management', de: 'Benutzerverwaltung' },
+							label: 'Usuarios y grupos',
+							translations: { en: 'Users & groups', de: 'Benutzer & Gruppen' },
 							slug: 'docentes/gestion-usuarios',
 						},
 						{
-							label: 'Gestión de comunicación',
-							translations: { en: 'Communication', de: 'Kommunikation' },
+							label: 'Comunicados y chat',
+							translations: { en: 'Announcements & chat', de: 'Mitteilungen & Chat' },
 							slug: 'docentes/gestion-comunicacion',
 						},
 						{
 							label: 'Las métricas',
 							translations: { en: 'Metrics', de: 'Metriken' },
 							slug: 'docentes/metricas',
+						},
+						{
+							label: 'Configuración de la institución',
+							translations: { en: 'School settings', de: 'Schuleinstellungen' },
+							slug: 'docentes/configuracion',
 						},
 						{
 							label: 'Cómo utilizar Eli (IA)',

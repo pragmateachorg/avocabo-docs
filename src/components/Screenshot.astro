@@ -19,10 +19,12 @@ interface Props {
 const { alt, src, caption, ratio = '16/9' } = Astro.props;
 ---
 
-<figure class="screenshot-placeholder not-content" style={`aspect-ratio:${ratio}`}>
+<figure class="screenshot-placeholder not-content" data-filled={src ? '' : undefined} style={src ? undefined : `aspect-ratio:${ratio}`}>
 	{
 		src ? (
-			<img src={src} alt={alt} />
+			<a href={src} target="_blank" rel="noopener" title="Ver la imagen en tamaño completo">
+				<img src={src} alt={alt} loading="lazy" />
+			</a>
 		) : (
 			<div class="screenshot-placeholder-inner">
 				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
