@@ -1,42 +1,43 @@
 ---
-title: Gestión de comunicación
-description: Envía comunicados a padres y familiares directamente desde PragmaTeach.
+title: Comunicados y chat
+description: Envía avisos a toda la institución o a grupos, y revisa quién los leyó.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-PragmaTeach incluye un canal de comunicación integrado para que docentes y
-administradores mantengan informados a padres y familiares, sin depender de
-canales externos dispersos (correo, chats de grupo, etc.).
-
 ## Enviar un comunicado
 
-Desde el menú lateral, entra a **Comunicación** y haz clic en
-**+ Nuevo comunicado**. Escribe el mensaje, elige a quién va dirigido
-(un grupo, un curso o toda la institución) y envíalo.
-
-<Screenshot alt="Editor de un nuevo comunicado con selector de destinatarios (grupo, curso o institución)" />
-
-<Aside type="tip">
-	Usa comunicados para anuncios importantes: cambios de horario, tareas con
-	fecha límite, eventos. Para conversaciones puntuales sobre un estudiante
-	en particular, es mejor usar el chat directo si tu institución lo tiene
-	habilitado.
+<Aside type="note">
+	La sección **Comunicados** está disponible para la administración de la
+	institución.
 </Aside>
 
-## Ver quién recibió y leyó un comunicado
+1. Abre **Comunicados** y pulsa **Redactar comunicado**.
+2. Escribe el título y el contenido en el editor.
+3. En **Destinatarios**, elige **Todos** o uno o varios grupos.
+4. Pulsa **Enviar**.
 
-Cada comunicado enviado muestra un resumen de entregas y lecturas, para que
-sepas si necesitas hacer seguimiento.
+<Screenshot src="/screenshots/comunicado-nuevo.png" alt="Editor de un comunicado nuevo con el selector de audiencia abierto: Todos o grupos" />
 
-<Screenshot alt="Vista de un comunicado enviado, mostrando cuántos destinatarios lo han leído" />
+## Ver quién lo leyó
 
-## Historial de comunicados
+Los comunicados se separan en **Enviados** y **Borradores**. Al abrir uno
+enviado ves la **tasa de lectura** y cuántas personas faltan leerlo.
 
-Todos los comunicados enviados quedan guardados y son accesibles tanto para
-ti como para los familiares, así nadie pierde información importante por no
-haber estado conectado ese día. Del lado de las familias, así es como se ve:
-[Comunicados](/estudiantes/comunicados/).
+<Screenshot src="/screenshots/comunicado-enviado.png" alt="Comunicado enviado con su tasa de lectura y la lista de enviados a la izquierda" />
 
-<Screenshot alt="Listado histórico de comunicados enviados, ordenados por fecha" />
+Así lo reciben las familias: [Comunicados](/estudiantes/comunicados/).
+
+## Chat
+
+La sección **Chat** reúne tus salas de conversación. Las salas se crean
+automáticamente cuando te unes a grupos, y también puedes pulsar
+**Nueva sala de chat**.
+
+<Screenshot src="/screenshots/chat.png" alt="Sección Chat con el botón Nueva sala de chat y el buscador de salas" />
+
+<Aside type="tip">
+	Usa comunicados para avisos que todos deben ver, como cambios de horario o
+	fechas importantes, y el chat para conversaciones.
+</Aside>

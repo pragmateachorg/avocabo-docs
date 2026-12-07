@@ -1,54 +1,48 @@
 ---
 title: Las métricas
-description: Cómo leer el progreso y el dominio de tus estudiantes en PragmaTeach.
+description: Dónde ver la actividad de la institución, el rendimiento de un curso y el avance de cada estudiante.
 ---
 
-import { Aside, CardGrid, Card } from '@astrojs/starlight/components';
+import { Aside } from '@astrojs/starlight/components';
 import Screenshot from '../../../components/Screenshot.astro';
 
-La sección **Métricas** te muestra cómo está progresando cada estudiante y
-cada grupo, para que puedas tomar decisiones sin adivinar.
+Hay dos lugares donde mirar:
 
-<Screenshot alt="Panel de métricas general con gráficos de progreso por grupo" />
+- **Métricas** (menú lateral, solo administración): toda la institución.
+- **Rendimiento** (dentro de cada curso): tus estudiantes, uno por uno.
 
-## Niveles de vista
+## Métricas de la institución
 
-<CardGrid>
-	<Card title="Por institución / curso">
-		Panorama general: cuánto se está usando la plataforma y cómo avanza el
-		contenido en conjunto.
-	</Card>
-	<Card title="Por grupo">
-		Compara el dominio y la actividad entre estudiantes de un mismo grupo.
-	</Card>
-	<Card title="Por estudiante">
-		El detalle completo de un estudiante: qué domina, qué está por
-		olvidarse y en qué necesita ayuda.
-	</Card>
-</CardGrid>
+<Screenshot src="/screenshots/metricas-institucion.png" alt="Métricas de la institución: usuarios, contenido y actividad de los últimos 15 días" />
 
-<Screenshot alt="Vista de métricas de un estudiante individual, con su nivel de dominio por tema o habilidad" />
+Puedes filtrar por grupo. Verás cuántas personas y cuánto contenido hay, y qué
+proporción de estudiantes y docentes estuvo activa en los últimos 15 días.
 
-## Qué significan las métricas principales
+Más abajo, **Cursos más activos** ordena los cursos según su actividad en el
+período que elijas.
 
-- **Dominio**: qué tan bien maneja un estudiante un tema o habilidad, según
-  el motor de [aprendizaje adaptativo](/diseno-pedagogico/aprendizaje-adaptativo/).
-  No es lo mismo que "actividad".
-- **Actividad**: cuánto tiempo y con qué frecuencia el estudiante usa la
-  plataforma.
-- **Tasa de acierto por ejercicio**: útil para detectar ejercicios mal
-  planteados, no solo estudiantes con dificultades.
+<Screenshot src="/screenshots/metricas-cursos.png" alt="Lista de cursos más activos con selector de período y actividad de docentes y estudiantes" />
 
-<Aside type="caution" title="Ojo con los promedios">
-	Un promedio de grupo alto puede esconder a uno o dos estudiantes muy
-	atrasados. Revisa siempre la vista por estudiante cuando algo te llame la
-	atención.
+## Rendimiento de un curso
+
+Entra al curso y abre **Acerca de → Rendimiento**.
+
+<Screenshot src="/screenshots/rendimiento-curso.png" alt="Resumen de rendimiento de un curso con inscritos, tasa de completado, puntuación y la tabla de estudiantes" />
+
+- **Calificado / Todas las lecciones** cambia qué lecciones se cuentan.
+- Puedes buscar, filtrar por grupo y ordenar por nombre, completado o
+  puntuación.
+
+## Detalle de un estudiante
+
+Pulsa a un estudiante de la tabla para ver sus lecciones y ejercicios
+completados, su puntuación y su avance módulo por módulo.
+
+<Screenshot src="/screenshots/rendimiento-estudiante.png" alt="Progreso de un estudiante con lecciones y ejercicios completados y su porcentaje de avance" />
+
+<Aside type="caution" title="Completado no es lo mismo que puntuación">
+	La **puntuación** viene de las
+	[pruebas calificadas](/diseno-pedagogico/lecciones-de-practica-y-calificadas/).
+	Un curso sin pruebas calificadas puede mostrar mucho avance y una puntuación
+	de 0.
 </Aside>
-
-## Exportar reportes
-
-Puedes exportar el detalle de métricas (por ejemplo, para una reunión con
-familias o con tu equipo directivo) desde el botón **Exportar** en la
-esquina superior de cada vista.
-
-<Screenshot alt="Botón 'Exportar' en la esquina superior derecha del panel de métricas" />

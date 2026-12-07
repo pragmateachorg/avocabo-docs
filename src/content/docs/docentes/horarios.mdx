@@ -1,0 +1,62 @@
+---
+title: Horarios
+description: Arma el horario semanal de la institución y publícalo para tus docentes.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+import Screenshot from '../../../components/Screenshot.astro';
+
+<Aside type="note">
+	**Horarios** aparece en el menú solo si la administración lo activó en
+	[Configuración](/docentes/configuracion/).
+</Aside>
+
+## Para la administración
+
+### 1. Define las horas de clase
+
+Pulsa **Configurar horas**. Son los bloques del día, iguales para todos los
+grupos. Puedes cargarlos uno a uno o usar **Generar horas** indicando inicio,
+duración, cantidad y recreos.
+
+<Aside type="caution">
+	Los cambios en las horas se aplican de inmediato, también en el horario ya
+	publicado.
+</Aside>
+
+### 2. Carga las clases
+
+Mira la grilla **Por grupo** y pulsa **Agregar** en una celda.
+
+<Screenshot src="/screenshots/horarios-grupo.png" alt="Horario semanal de un grupo con materia, docente y salón en cada hora" />
+
+Cada clase tiene uno o más docentes, materia y salón (opcional).
+
+<Screenshot src="/screenshots/horarios-clase.png" alt="Ventana Editar clase con grupo, docentes, materia y salón" />
+
+Si un docente, grupo o salón queda ocupado dos veces, PragmaTeach te avisa.
+Cuando es intencional (por ejemplo, un docente con dos grupos juntos), puedes
+**Descartar** el aviso. Los choques sin resolver ni descartar impiden publicar.
+
+La vista **Por docente** muestra la semana de cada persona.
+
+<Screenshot src="/screenshots/horarios-docente.png" alt="Horario semanal visto por docente" />
+
+### 3. Publica
+
+Mientras el horario está en **Borrador**, los cambios no llegan a los
+docentes. Al pulsar **Publicar** lo ven y reciben un aviso.
+
+### Solicitudes
+
+En la pestaña **Solicitudes** apruebas o rechazas la disponibilidad y los
+pedidos de cambio de tus docentes. Aprobar un pedido de cambio solo registra
+la decisión: la clase la mueves tú en el horario.
+
+## Para docentes
+
+- **Mi semana**: tus clases del horario publicado.
+- **Mi disponibilidad**: marca cuándo puedes dar clase y cuándo estás ocupado.
+  No hace falta decir dónde.
+- **Mis solicitudes**: el estado de lo que enviaste. Para cambiar una clase,
+  usa **Pedir un cambio**.

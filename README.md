@@ -74,9 +74,9 @@ import Step from '../../../components/Step.astro';
 
 ## Screenshots
 
-Every screenshot in the docs is a placeholder until a real image is added.
-See **[SCREENSHOTS.md](./SCREENSHOTS.md)** for the full checklist (83
-images) with suggested filenames and what each one should show.
+Teacher/admin pages use real screenshots from the dashboard. The rest are
+still placeholders: see **[SCREENSHOTS.md](./SCREENSHOTS.md)** for the pending
+list.
 
 To fill one in: drop the file into `public/screenshots/`, then add
 `src="/screenshots/<filename>"` to the matching `<Screenshot alt="...">`

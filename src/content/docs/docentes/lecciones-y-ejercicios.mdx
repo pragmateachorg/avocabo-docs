@@ -1,0 +1,55 @@
+---
+title: Lecciones y ejercicios
+description: Añade ejercicios a tus lecciones, revísalos y actívalas para tus estudiantes.
+---
+
+import Screenshot from '../../../components/Screenshot.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+Cada curso se organiza en **módulos**, cada módulo en **lecciones**, y cada
+lección contiene **ejercicios**.
+
+## Añadir módulos y lecciones
+
+En el panel izquierdo del curso, pulsa **+** junto al curso para crear un
+módulo, o junto a un módulo para crear una lección. Puedes escribirlos a mano
+o elegir **Generar con IA**.
+
+## Abrir una lección
+
+Al pulsar una lección se abre a la derecha, con su objetivo de aprendizaje y
+sus ejercicios.
+
+<Screenshot src="/screenshots/leccion.png" alt="Panel de una lección con el aviso de materiales de referencia, el objetivo de aprendizaje y la lista de ejercicios" />
+
+## Añadir ejercicios
+
+Pulsa **Agregar Ejercicio** y elige el tipo. Están agrupados en:
+
+- **Teóricos**: resumen, video y animación interactiva.
+- **Prácticos**: opción múltiple, selección en el texto, tarea sin conexión,
+  clasificación y, en **Más tipos de ejercicio**, el resto de los formatos.
+
+<Screenshot src="/screenshots/ejercicio-tipos.png" alt="Selector de tipos de ejercicio, separado en teóricos y prácticos" />
+
+## Revisar un ejercicio
+
+Cada ejercicio tiene tres pestañas: **Vista previa** (como lo verá el
+estudiante), **Editar** y **Respuestas**. También puede estar en **Borrador**
+o **Activo**.
+
+<Screenshot src="/screenshots/ejercicio-vista.png" alt="Vista previa de un ejercicio de opción múltiple con las pestañas Vista previa, Editar y Respuestas" />
+
+## Activar una lección
+
+Las lecciones permanecen ocultas hasta que las activas. Abre el menú **⋯** de
+la lección en el panel izquierdo. Desde ahí puedes activarla o desactivarla,
+programar su activación, marcarla como prueba calificada, clonarla, copiarla
+o eliminarla. Las opciones disponibles dependen del estado de la lección.
+
+<Screenshot src="/screenshots/leccion-menu.png" alt="Menú de una lección con las opciones Agregar Ejercicio, Desactivar Lección, Clonar, Copiar y Eliminar" />
+
+<Aside type="tip">
+	Las lecciones son de práctica salvo que las marques como prueba calificada.
+	Ver [Lecciones de práctica y pruebas calificadas](/diseno-pedagogico/lecciones-de-practica-y-calificadas/).
+</Aside>
